@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ethics-01",
+    "topic": "Prinsip etika",
+    "question": "Seorang profesional menyadari bahwa perubahan yang ia buat menyebabkan data pelanggan keliru. Ia segera melaporkan dampak dan membantu pemulihan. Prinsip apa yang paling jelas diterapkan?",
+    "options": ["Otonomi", "Tanggung jawab", "Prestise profesi", "Asosiasi profesional"],
+    "answerIndex": 1,
+    "explanation": "Prinsip tanggung jawab mencakup kesediaan bertanggung jawab atas pekerjaan dan konsekuensinya, termasuk mengungkapkan masalah dan membantu penanganan.",
+    "source": "Catatan Tugas Sesi 3 — Enam Prinsip Etika"
+  },
+  {
+    "id": "ethics-02",
+    "topic": "Profesi dan pekerjaan",
+    "question": "Pernyataan yang paling tepat membedakan profesi dari pekerjaan umum adalah ...",
+    "options": ["Profesi selalu dilakukan di kantor", "Profesi memiliki keahlian khusus, pendidikan, dan standar etik", "Pekerjaan umum tidak pernah membutuhkan keterampilan", "Profesi tidak memerlukan tanggung jawab"],
+    "answerIndex": 1,
+    "explanation": "Profesi mempunyai karakteristik khusus, seperti keahlian berbasis pengetahuan, pendidikan atau pelatihan, kompetensi, kode etik, dan tanggung jawab profesional.",
+    "source": "Catatan Diskusi Sesi 2 — Profesi dan Pekerjaan"
+  },
+  {
+    "id": "ethics-03",
+    "topic": "Prinsip etika",
+    "question": "Profesional diberi wewenang memilih cara menyelesaikan pekerjaan, tetapi keputusan tetap harus sesuai kode etik. Ini mencerminkan prinsip ...",
+    "options": ["Otonomi", "Keadilan", "Perlindungan hak pekerja", "Penyelesaian masalah"],
+    "answerIndex": 0,
+    "explanation": "Otonomi memberi profesional kewenangan menjalankan pekerjaan dan mengambil keputusan, dengan tetap tunduk pada kode etik profesi.",
+    "source": "Catatan Tugas Sesi 3 — Enam Prinsip Etika"
+  },
+  {
+    "id": "ethics-04",
+    "topic": "Prinsip etika",
+    "question": "Membagi hak dan kewajiban secara patut serta tidak melempar tanggung jawab sendiri kepada rekan kerja paling berkaitan dengan prinsip ...",
+    "options": ["Integritas moral", "Keadilan", "Otonomi", "Status profesi"],
+    "answerIndex": 1,
+    "explanation": "Prinsip keadilan menuntut hak dan kewajiban diberikan kepada pihak yang berhak, dan tanggung jawab tidak dialihkan begitu saja kepada orang lain.",
+    "source": "Catatan Tugas Sesi 3 — Enam Prinsip Etika"
+  },
+  {
+    "id": "ethics-05",
+    "topic": "Prinsip etika",
+    "question": "Seseorang tetap jujur dan konsisten memegang komitmen moral meski tindakannya tidak diawasi. Hal ini paling dekat dengan ...",
+    "options": ["Integritas moral", "Otonomi kerja", "Lisensi", "Pengakuan masyarakat"],
+    "answerIndex": 0,
+    "explanation": "Integritas moral berarti kualitas dan komitmen moral diterapkan secara konsisten dalam pekerjaan dan tanggung jawab profesional.",
+    "source": "Catatan Tugas Sesi 3 — Enam Prinsip Etika"
+  },
+  {
+    "id": "ethics-06",
+    "topic": "Ciri profesi",
+    "question": "Manakah contoh ciri profesi yang membantu memastikan kompetensi seseorang di bidang tertentu?",
+    "options": ["Ujian kompetensi dan pelatihan institusional", "Jam kerja yang sama untuk semua orang", "Tidak adanya standar perilaku", "Kebebasan mengabaikan aturan"],
+    "answerIndex": 0,
+    "explanation": "Materi membahas ujian kompetensi dan pelatihan institusional sebagai karakteristik profesi yang mendukung pengetahuan dan pengalaman praktis.",
+    "source": "Catatan Diskusi Sesi 2 — Profesi dan Pekerjaan"
+  },
+  {
+    "id": "ethics-07",
+    "topic": "Etika profesi",
+    "question": "Mengapa etika berguna ketika profesional menghadapi persoalan di tempat kerja?",
+    "options": ["Agar keputusan dapat dibuat tanpa mempertimbangkan pihak lain", "Sebagai pedoman untuk menilai masalah dan menentukan tindakan secara bertanggung jawab", "Agar semua konflik dihindari dengan menyembunyikan informasi", "Untuk menggantikan seluruh keahlian teknis"],
+    "answerIndex": 1,
+    "explanation": "Etika menjadi pedoman perilaku dan membantu persoalan dinilai secara kritis serta sistematis, bukan hanya berdasarkan perasaan atau kepentingan sepihak.",
+    "source": "Catatan Diskusi Sesi 1 — Manfaat Etika Profesi"
+  },
+  {
+    "id": "ethics-08",
+    "topic": "Lisensi software",
+    "question": "Sebuah organisasi memasang software berlisensi pada lebih banyak perangkat daripada jumlah yang diizinkan. Isu yang paling tepat adalah ...",
+    "options": ["Under-licensing", "Cyberstalking", "Typosquatting", "Data theft"],
+    "answerIndex": 0,
+    "explanation": "Under-licensing terjadi ketika jumlah penggunaan atau instalasi melebihi cakupan lisensi yang dimiliki.",
+    "source": "Catatan Diskusi Sesi 6 — Jenis Pembajakan Software"
+  },
+  {
+    "id": "ethics-09",
+    "topic": "Lisensi software",
+    "question": "Toko komputer menjual komputer dengan software komersial yang sudah dipasang tanpa izin atau lisensi yang sah. Praktik ini dikenal sebagai ...",
+    "options": ["Harddisk loading", "Non-repudiation", "Cyberstalking", "Authentication"],
+    "answerIndex": 0,
+    "explanation": "Harddisk loading merujuk pada pemasangan software tanpa izin pada komputer yang kemudian dijual kepada pengguna.",
+    "source": "Catatan Diskusi Sesi 6 — Jenis Pembajakan Software"
+  },
+  {
+    "id": "ethics-10",
+    "topic": "Kejahatan siber",
+    "question": "Seseorang mengambil data dari sistem komputer tanpa izin, lalu menjualnya kepada pihak lain. Aktivitas ini disebut ...",
+    "options": ["Data theft", "Cyberstalking", "Cybersquatting", "Harddisk loading"],
+    "answerIndex": 0,
+    "explanation": "Data theft adalah pencurian data atau informasi secara ilegal; data tersebut dapat digunakan pelaku atau dijual kepada pihak lain.",
+    "source": "Catatan Tugas Sesi 7 — Jenis Cybercrime"
+  },
+  {
+    "id": "ethics-11",
+    "topic": "Kejahatan siber",
+    "question": "Serangan yang membebani sistem agar layanan tidak dapat diakses pengguna disebut ...",
+    "options": ["Denial of Service", "Carding", "Typosquatting", "Non-repudiation"],
+    "answerIndex": 0,
+    "explanation": "Denial of Service (DoS) bertujuan mengganggu atau melumpuhkan layanan sehingga pengguna yang sah tidak dapat mengaksesnya.",
+    "source": "Catatan Tugas Sesi 7 — Jenis Cybercrime"
+  },
+  {
+    "id": "ethics-12",
+    "topic": "Kejahatan siber",
+    "question": "Apa perbedaan yang ditekankan dalam catatan kuliah antara hacker dan cracker?",
+    "options": ["Hacker mempelajari sistem; cracker menggunakan kemampuan teknis untuk tindakan negatif", "Hacker mencuri data; cracker hanya membuat lisensi", "Hacker selalu bekerja untuk pemerintah; cracker selalu bekerja untuk perusahaan", "Tidak ada perbedaan makna"],
+    "answerIndex": 0,
+    "explanation": "Catatan kuliah menggambarkan hacker sebagai orang yang mendalami sistem, sedangkan cracker memanfaatkan kemampuan teknis untuk tindakan merugikan. Penggunaan istilah di dunia nyata dapat bervariasi menurut konteks.",
+    "source": "Catatan Tugas Sesi 7 — Jenis Cybercrime"
+  },
+  {
+    "id": "ethics-13",
+    "topic": "Keamanan informasi",
+    "question": "Login memverifikasi bahwa pengguna benar-benar pihak yang ia nyatakan. Dimensi keamanan yang terutama digunakan adalah ...",
+    "options": ["Autentikasi", "Ketersediaan", "Privasi", "Non-repudiation"],
+    "answerIndex": 0,
+    "explanation": "Autentikasi memeriksa identitas pengguna atau entitas yang berkomunikasi. Kontrol akses kemudian menentukan tindakan apa yang diizinkan.",
+    "source": "Catatan Diskusi Sesi 8 — ITU-T X.800 dan X.805"
+  },
+  {
+    "id": "ethics-14",
+    "topic": "Keamanan informasi",
+    "question": "Sistem menjaga agar catatan transaksi tidak diubah tanpa izin. Dimensi keamanan yang paling langsung terkait adalah ...",
+    "options": ["Integritas data", "Ketersediaan", "Privasi", "Autentikasi"],
+    "answerIndex": 0,
+    "explanation": "Integritas data menjaga kebenaran dan keakuratan informasi dari perubahan, penghapusan, atau penambahan yang tidak sah.",
+    "source": "Catatan Diskusi Sesi 8 — ITU-T X.800 dan X.805"
+  },
+  {
+    "id": "ethics-15",
+    "topic": "Keamanan informasi",
+    "question": "Pernyataan yang sesuai dengan ringkasan materi ITU-T adalah ...",
+    "options": ["X.800 membahas arsitektur keamanan OSI; X.805 membahas keamanan komunikasi end-to-end", "X.800 dan X.805 adalah jenis lisensi software", "X.805 hanya mengatur organisasi profesi TI", "X.800 membahas karier profesional"],
+    "answerIndex": 0,
+    "explanation": "Catatan kuliah membedakan X.800 sebagai arsitektur keamanan pada OSI dan X.805 sebagai arsitektur keamanan untuk komunikasi end-to-end.",
+    "source": "Catatan Diskusi Sesi 8 — ITU-T X.800 dan X.805"
+  }
+]
