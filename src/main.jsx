@@ -3,15 +3,26 @@ import { createRoot } from 'react-dom/client';
 const subjectFiles = import.meta.glob('./data/*.json', { eager: true, import: 'default' });
 import './styles.css';
 
-// Every JSON file in src/data automatically becomes a subject bank.
+// JSON files provide either a question bank or a study guide.
 const subjects = Object.entries(subjectFiles)
-  .map(([filePath, questions]) => {
+  .map(([filePath, data]) => {
     const fileName = filePath.split('/').pop().replace(/\.json$/i, '');
     const id = fileName.toLowerCase();
     const name = fileName.replace(/[-_]+/g, ' ').replace(/\b\p{L}/gu, (letter) => letter.toUpperCase());
-    return { id, name, questions: Array.isArray(questions) ? questions : [] };
+    return {
+      id,
+      name,
+      questions: Array.isArray(data) ? data : [],
+      guide: data.type === 'study-guide' ? data : null,
+    };
   })
   .sort((a, b) => a.name.localeCompare(b.name, 'id'));
+for (const guide of subjects.filter((subject) => subject.guide?.after)) {
+  const previous = subjects.find((subject) => subject.id === guide.guide.after);
+  if (!previous || previous === guide) continue;
+  subjects.splice(subjects.indexOf(guide), 1);
+  subjects.splice(subjects.indexOf(previous) + 1, 0, guide);
+}
 const STORAGE_KEY = 'bank-soal-state-v1';
 
 function loadState() {
@@ -29,6 +40,27 @@ function shuffle(items) {
 function getSubjectId() {
   const id = window.location.pathname.split('/').filter(Boolean)[0];
   return subjects.some((subject) => subject.id === id) ? id : null;
+}
+
+function StudyGuide({ guide }) {
+  return (
+    <article className="study-guide">
+      <p>{guide.intro}</p>
+      <nav aria-label="Daftar isi">
+        <h2>Daftar isi</h2>
+        <ol>
+          {guide.sections.map(({ id, title }) => <li key={id}><a href={`#${id}`}>{title}</a></li>)}
+        </ol>
+      </nav>
+      {guide.sections.map(({ id, title, notes, source }) => (
+        <section className="question-card" id={id} key={id}>
+          <h2>{title}</h2>
+          {notes.map((note) => <p className="essay-explanation" key={note}>{note}</p>)}
+          <p className="source">Bahan belajar: {source}</p>
+        </section>
+      ))}
+    </article>
+  );
 }
 
 function App() {
@@ -99,7 +131,7 @@ function App() {
             <h1>{subject.name}</h1>
             {subject.questions.length > 0 && <button className="reset-button" onClick={resetCurrentBank}>Reset nomor &amp; jawaban</button>}
           </div>
-          {orderedQuestions.length === 0 ? <p className="empty-state">Belum ada soal untuk mata kuliah ini.</p> : (
+          {subject.guide ? <StudyGuide guide={subject.guide} /> : orderedQuestions.length === 0 ? <p className="empty-state">Belum ada soal untuk mata kuliah ini.</p> : (
             <ol className="question-list">
               {orderedQuestions.map((question, index) => {
                 if (question.type === 'essay') {

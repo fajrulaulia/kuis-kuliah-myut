@@ -1,0 +1,147 @@
+{
+  "type": "study-guide",
+  "after": "pengantar-sains-data-v3-essay",
+  "intro": "Rangkuman STDA4101 dari catatan Akademik sesi 1–8, tugas dan lembar jawaban, materi PDF, serta pola soal V3. Rumus dan contoh penyelesaian tersedia langsung di setiap bagian.",
+  "sections": [
+    {
+      "id": "alur",
+      "title": "Sesi 1 · Dari data ke insight",
+      "notes": [
+        "Insight adalah temuan dari data yang membantu menjawab pertanyaan dan menentukan tindakan. Alurnya: rumuskan masalah dan indikator → kumpulkan data → eksplorasi dan siapkan data → analisis atau latih model → komunikasikan melalui storytelling → gunakan hasil dan pantau dampaknya.",
+        "Contoh: untuk memahami penurunan pendaftar, samakan periode promosi dan pendaftaran, periksa data kosong dan duplikasi, bandingkan kanal, jelaskan batas atribusi, lalu pantau pendaftaran setelah strategi diperbaiki. Tentukan indikator keberhasilan sebelum analisis."
+      ],
+      "source": "Diskusi 1"
+    },
+    {
+      "id": "skala",
+      "title": "Sesi 2 · Jenis data, skala, dan e-wallet",
+      "notes": [
+        "Data tabular menyusun observasi pada baris dan atribut pada kolom, misalnya CSV, XLSX, atau tabel SQL. Data teks dan citra memerlukan representasi tambahan. ID institusi adalah pengenal, bukan besaran walau ditulis dengan angka. Jumlah transaksi adalah numerik diskrit, sedangkan durasi dan suhu adalah kontinu.",
+        "Nominal: kategori tanpa urutan, misalnya jenis e-wallet. Ordinal: kategori berurutan, misalnya top up kecil (< Rp1 juta), sedang (Rp1–5 juta), dan besar (> Rp5 juta). Jarak antarkategori tidak ditentukan. Interval: selisih bermakna, nol tidak mutlak, misalnya Celsius. Rasio: nol bermakna, misalnya nominal rupiah sebelum dikelompokkan. Gunakan frekuensi untuk kategori dan pilih ukuran pusat sesuai skala."
+      ],
+      "source": "Diskusi 2 dan PDF Data Tabular dan Numerik"
+    },
+    {
+      "id": "deskriptif",
+      "title": "Sesi 3 · Tugas 1: statistik deskriptif",
+      "notes": [
+        "Deskriptif merangkum data yang diamati. Inferensi mengambil kesimpulan tentang populasi dari sampel dengan memperhitungkan ketidakpastian. Univariat membahas satu variabel, bivariat dua, dan multivariat lebih dari dua. Pada Tugas 1, fokusnya satu kolom Anggaran Pemasaran, meskipun berkas juga berisi ID, kunjungan situs, posting media sosial, dan jumlah pendaftar.",
+        "Mean = Σx/n. Median = nilai tengah setelah diurutkan, atau rata-rata dua nilai tengah untuk n genap. Modus = nilai berfrekuensi tertinggi, bisa lebih dari satu. Range = maks − min. Varians sampel s² = Σ(xᵢ − x̄)²/(n−1), varians populasi σ² = Σ(xᵢ − μ)²/N. Simpangan baku adalah akar varians sehingga kembali ke satuan data. Standard error mean = s/√n. Trirata = (Q1 + 2 × median + Q3)/4, misalnya (4 + 2×6 + 10)/4 = 6,5.",
+        "V3: pengunjung perpustakaan 45, 52, 48, 55, 50, 47, 53, 49, 51, 50. Jumlah 500 → mean 50. Urutkan untuk mendapatkan nilai tengah ke-5 dan ke-6, keduanya 50. Modus 50, rentang 55−45 = 10. Jumlah kuadrat selisih 78 → SD populasi √(78/10) ≈ 2,79, SD sampel √(78/9) ≈ 2,94.",
+        "Dataset Tugas 1: n = 100, mean 127,16, median 133,50, modus 53/97/149/159, minimum 51, maksimum 199, rentang 148 juta rupiah. Varians populasi 1.733,65 (juta rupiah)², SD populasi 41,64 juta dan SD sampel 41,8469 juta. Histogram di lembar jawaban menunjukkan frekuensi tertinggi 15 pada interval 139,8–154,6 juta dan terendah 5 pada 80,6–95,4 juta. Tafsirkan pusat dan sebaran bersama, karena satu nilai rata-rata bisa menyembunyikan bentuk distribusi."
+      ],
+      "source": "Tugas 1 dan lembar jawaban, PDF Statistik Deskriptif, V3 soal 1"
+    },
+    {
+      "id": "kualitas",
+      "title": "Sesi 3 · Distribusi, sampling, dan kesalahan analisis",
+      "notes": [
+        "Histogram membagi data numerik ke dalam interval. Baca bentuk, konsentrasi, ekor, celah, dan pencilan. Pilihan lebar interval memengaruhi pola yang terlihat. Boxplot merangkum median, Q1, Q3 dan sebaran. IQR = Q3 − Q1. Aturan 1,5 IQR menandai calon pencilan, yang perlu diperiksa sebelum dibuang. Skewness mengukur kemencengan. Ekor panjang ke kanan berarti kemencengan positif. Kurtosis berkaitan dengan berat ekor dan kepekaan pada nilai ekstrem. Simetris saja belum membuktikan distribusi normal.",
+        "Populasi adalah himpunan sasaran, sampel adalah bagian yang diamati. Probability sampling memakai peluang pemilihan yang diketahui (acak sederhana, stratifikasi, klaster, atau sistematik dengan awal acak). Nonprobability sampling seperti convenience atau purposive memiliki batas generalisasi. Distribusi probabilitas menjelaskan peluang nilai variabel acak. Uji parametrik memiliki asumsi yang spesifik untuk tiap metode, misalnya uji t dan ANOVA. Chi-square, Mann–Whitney, dan Kruskal–Wallis juga memiliki asumsi meski bentuknya berbeda.",
+        "Kekeliruan trivial: menyajikan angka tanpa nilai tambah. Kekeliruan manual: contoh salah pilih kolom, salah salin nilai, atau salah pembagi. Kekeliruan ekstraksi: memilih metode atau parameter yang tidak cocok. Cek akurasi instrumen saat akuisisi, kualitas pembersihan dan penggabungan saat pengolahan, lalu relevansi grafik dan interpretasi saat menggunakan hasil."
+      ],
+      "source": "Tugas 1 bagian eksplorasi, inferensi dan kekeliruan analisis, PDF Statistik Deskriptif"
+    },
+    {
+      "id": "grafik",
+      "title": "Sesi 4 · Visualisasi, pemasaran dan diagram lingkaran",
+      "notes": [
+        "Tentukan tujuan (eksplorasi, analisis/konfirmasi, atau komunikasi), audiens, lalu grafik. Batang membandingkan kategori, garis menunjukkan tren waktu, histogram dan boxplot menunjukkan distribusi, scatter plot menunjukkan pola dua angka, bubble menambah variabel melalui ukuran titik, heatmap memakai warna, dan peta menampilkan pola geografis. Hierarki dapat ditampilkan sebagai treemap dan relasi antarsimpul sebagai jaringan. Interaksi berguna untuk eksplorasi, sedangkan grafik statis cocok untuk menjelaskan temuan tertentu.",
+        "Kampus dapat membandingkan iklan digital, baliho, spanduk, dan situs web dengan batang. Definisikan ukuran yang sama, misalnya pendaftar per juta rupiah atau biaya per pendaftar. Cantumkan satuan, jangka waktu, sumber, dan dasar atribusi. Jumlah pendaftar tertinggi belum tentu berarti biaya per pendaftar terendah.",
+        "V3: peminjaman Fiksi 45, Sains dan Teknologi 30, Sejarah 20, Bahasa 25, Bisnis dan Ekonomi 40. Total 160. Persentase = frekuensi/160 × 100%, sudut = frekuensi/160 × 360°. Hasil berurutan: 28,125% (101,25°), 18,75% (67,5°), 12,5% (45°), 15,625% (56,25°), dan 25% (90°). Sejarah paling kecil. Ini ringkasan univariat atas kategori buku karena frekuensi adalah hasil penghitungan dari variabel kategori."
+      ],
+      "source": "Diskusi 4, PDF Visualisasi Data dan Hubungan Dua Variabel, V3 soal 2"
+    },
+    {
+      "id": "asosiasi",
+      "title": "V3 · Rumusan masalah asosiatif dan regresi",
+      "notes": [
+        "Pertanyaan deskriptif menanyakan bagaimana distribusi IPK. Pertanyaan asosiatif menanyakan apakah jam belajar atau persentase kehadiran berkaitan dengan IPK. Prediktor X bisa jam belajar dan respons Y adalah IPK. Pilih Pearson untuk hubungan linear antardua angka saat asumsi layak, Spearman untuk hubungan monoton berdasarkan peringkat, atau uji t dua sampel independen jika membandingkan IPK dua kelompok dan asumsi terpenuhi. Variabel yang berhubungan belum membuktikan sebab-akibat.",
+        "Scatter plot: setiap pasangan adalah satu titik. Periksa arah, kekuatan, apakah pola linear, dan pencilan. Untuk regresi linear sederhana ŷ = a + bX, b = Σ[(xᵢ−x̄)(yᵢ−ȳ)]/Σ(xᵢ−x̄)², a = ȳ−b×x̄. Residu = nilai aktual dikurangi prediksi. Kemiringan menyatakan perubahan prediksi Y per satu satuan X.",
+        "Contoh V3: X = jumlah pengunjung, Y = penjualan dalam juta rupiah. Pasangan (10,2), (20,4), (30,5), (40,8), (50,10) menunjukkan tren naik. Pakai persamaan yang diberikan di soal: Ŷ = 0,2X − 0,2. Untuk X = 35, prediksi = 7 − 0,2 = 6,8 juta. Koefisien 0,2 berarti prediksi bertambah Rp200.000 per pengunjung. Ini model yang diberikan. Jika diminta menghitung garis kuadrat terkecil dari lima titik, hasilnya sama: b = 200/1.000 = 0,2 dan a = 5,8 − 0,2×30 = −0,2. Prediksi di luar rentang 10–50 lebih berisiko, dan hanya ada lima hari serta satu prediktor."
+      ],
+      "source": "V3 soal 3–4, Diskusi 4 dan 6, PDF Hubungan Dua Variabel"
+    },
+    {
+      "id": "uji-t",
+      "title": "Sesi 5 · Tugas 2: uji hipotesis satu sampel",
+      "notes": [
+        "Tetapkan parameter dan hipotesis sebelum menghitung. Untuk pertanyaan apakah μ > 100 juta, gunakan H₀: μ ≤ 100 dan H₁: μ > 100, sehingga uji satu sisi kanan dengan μ₀ = 100. Alternatif μ < μ₀ memakai sisi kiri, sedangkan μ ≠ μ₀ memakai dua sisi. Uji t satu sampel sesuai saat σ tidak diketahui, pengamatan independen, dan distribusi atau ukuran sampel mendukung pendekatan. Periksa cara sampling dan pencilan.",
+        "n = 100, x̄ = 127,16, s = 41,8469. SE = 41,8469/√100 = 4,18469. t = (127,16−100)/4,18469 ≈ 6,4903. df = 100−1 = 99. Pada α = 0,05 sisi kanan, t kritis ≈ 1,6604. Karena t > t kritis, tolak H₀. Data memberikan bukti rata-rata anggaran populasi lebih dari 100 juta dengan asumsi uji terpenuhi.",
+        "Kesalahan tipe I: menolak H₀ padahal benar. Tipe II: gagal menolak H₀ ketika alternatif benar. P-value menghitung peluang memperoleh statistik setidaknya se-ekstrem yang diamati di bawah H₀ dan asumsi uji. Tolak jika p ≤ α. Bila tidak melewati batas, tulis ‘belum cukup bukti’, dan pisahkan signifikansi statistik dari manfaat praktis. ANOVA dapat digunakan untuk membandingkan rata-rata beberapa kelompok bila asumsi relevan terpenuhi."
+      ],
+      "source": "Tugas 2 dan lembar jawaban, Tugas 1 bagian inferensi"
+    },
+    {
+      "id": "ml",
+      "title": "Sesi 6 · Alur machine learning dan pilihan metode",
+      "notes": [
+        "Machine learning (ML) mempelajari pola dari data dan merupakan bagian AI. Deep learning adalah bagian ML yang memakai jaringan saraf berlapis. Fitur adalah masukan, label adalah target. Algoritma adalah cara belajar, model adalah hasil pelatihan. Akuisisi dan representasi: kumpulkan data, proses, ekstrak fitur, klasifikasikan bila relevan, lalu interpretasikan.",
+        "Alur kerja: tentukan target → kumpulkan dan bersihkan data → bagi data → latih dan validasi → evaluasi data yang disisihkan → terapkan dan pantau. Tangani nilai hilang, duplikasi, format, dan pencilan sesuai konteks. Untuk normalisasi min–maks gunakan (x−min)/(max−min) dengan batas dari data latih. Fitur konstan perlu ditangani terpisah. Pelajari penyetelan dan transformasi dari data latih agar data uji tidak bocor.",
+        "Supervised memakai label untuk regresi atau klasifikasi. Unsupervised mencari struktur, misalnya kelompok kebiasaan belajar. Semi-supervised menggabungkan sedikit data berlabel dengan banyak data tanpa label. Reinforcement learning melatih agen memilih aksi di lingkungan berdasarkan reward, termasuk penalti, untuk memaksimalkan imbalan jangka panjang.",
+        "Contoh pemilihan: prediksi nilai ujian → regresi, status risiko putus studi → klasifikasi, segmentasi pola belajar → clustering, pemetaan banyak fitur → reduksi dimensi, navigasi robot → reinforcement learning. Turing Test adalah gagasan historis tentang kemampuan percakapan mesin. Kemampuan AI yang dibahas mencakup identifikasi/klasifikasi, perencanaan, penalaran, pembelajaran, dan agen cerdas."
+      ],
+      "source": "Diskusi 6 bagian I–II, V–VIII, XII–XIII dan XVII–XXII"
+    },
+    {
+      "id": "prediksi",
+      "title": "Sesi 6 · Regresi dan klasifikasi",
+      "notes": [
+        "Regresi memprediksi nilai numerik. Regresi linear sederhana memakai satu prediktor, berganda memakai beberapa, dan polinomial menambah suku pangkat untuk pola melengkung. Decision tree regression membagi data menjadi wilayah, random forest regression merata-ratakan banyak pohon, dan support vector regression menyeimbangkan toleransi galat dengan kompleksitas model.",
+        "Kasus hujan, suhu, luas lahan terbakar: Y adalah luas, X adalah hujan dan suhu. Walau pola awal belum diketahui, mulai dengan eksplorasi dan model sederhana, lalu bandingkan pohon atau model lain pada data yang disisihkan. Pada model ŷ = 20 − 0,3×hujan + 2×suhu, untuk hujan 40 dan suhu 30, prediksi = 20−12+60 = 68 satuan luas. Koefisien berganda ditafsirkan dengan prediktor lain tetap.",
+        "Klasifikasi memprediksi kategori. Logistic regression memperkirakan probabilitas kelas. KNN memilih kelas dari tetangga terdekat, jadi skala fitur dan nilai k penting. Pohon klasifikasi memakai aturan berurutan dan mudah dibaca. Random forest menggabungkan banyak pohon. SVM mencari batas dengan margin, dan kernel dapat membantu pola nonlinier. Naïve Bayes memakai probabilitas dengan asumsi independensi bersyarat fitur. Pilih berdasarkan target, jenis data, performa, dan kebutuhan interpretasi."
+      ],
+      "source": "Diskusi 6 bagian III–IV dan Lembar Jawaban"
+    },
+    {
+      "id": "clustering",
+      "title": "Sesi 6 · Clustering, reduksi dimensi dan reinforcement learning",
+      "notes": [
+        "K-means mengalokasikan titik pada pusat terdekat dan menghitung ulang pusat sampai stabil. Tentukan k, periksa skala dan pencilan. Hierarchical clustering menyusun kelompok bertingkat yang dapat dilihat pada dendrogram. DBSCAN mengelompokkan berdasarkan kepadatan dan dapat menandai titik sebagai noise. Pilihan bergantung bentuk kelompok, kepadatan, dan kebutuhan interpretasi.",
+        "PCA memproyeksikan data ke arah dengan variasi tinggi tanpa label. t-SNE membantu melihat kedekatan lokal dalam visualisasi berdimensi rendah dan perlu hati-hati saat menafsirkan jarak global. Linear Discriminant Analysis (LDA) memakai label untuk mencari proyeksi yang membantu memisahkan kelas.",
+        "Reinforcement learning: agen mengamati keadaan, memilih aksi, menerima reward/penalti, lalu memperbarui strategi. Q-learning mempelajari nilai keadaan–aksi. DQN mendekati nilai Q dengan jaringan saraf. Policy gradient memperbarui kebijakan secara langsung. Actor–critic memisahkan pemilih aksi dan penilai. Contoh penerapan: robot kampus, logistik, energi, penjadwalan, permainan, dan otomasi."
+      ],
+      "source": "Diskusi 6 bagian V–VIII"
+    },
+    {
+      "id": "deep",
+      "title": "Sesi 6 · Deep learning, ensemble dan evaluasi",
+      "notes": [
+        "ANN terdiri dari masukan, lapisan tersembunyi, dan keluaran. Neuron menghitung kombinasi berbobot lalu menerapkan aktivasi. Fully connected menghubungkan neuron antarlapisan, sedangkan feedforward menjelaskan arah alir maju. CNN menangkap pola lokal pada citra. RNN membawa informasi urutan. Transformer memakai perhatian untuk hubungan antarelemen. GAN mempertemukan generator pembuat contoh dengan discriminator penilai. Pertimbangkan data, komputasi, kepekaan proses pelatihan, keamanan, dan privasi.",
+        "Bagging melatih model pada sampel ulang dan menggabungkan prediksi untuk mengurangi varians, seperti random forest. Boosting menambah model secara bertahap untuk memperbaiki galat, seperti XGBoost. Stacking melatih model penggabung dari prediksi beberapa model dasar. Pakai prediksi validasi untuk pelatihan penggabung agar evaluasi tidak bocor.",
+        "Confusion matrix: TP positif benar, FP salah positif, TN negatif benar, FN salah negatif. Accuracy = (TP+TN)/total, precision = TP/(TP+FP), recall = TP/(TP+FN), specificity = TN/(TN+FP). Jika TP=8, FP=2, TN=6, FN=4: accuracy 70%, precision 80%, recall 66,67%, specificity 75%. ROC membandingkan recall dan FPR = 1−specificity pada berbagai ambang. AUROC meringkas kemampuan pemeringkatan kelas, sedangkan pemilihan ambang mengikuti biaya kesalahan.",
+        "MSE = Σ(yᵢ−ŷᵢ)²/n. Aktual 2, 4, 6 dan prediksi 3, 4, 4 → (1+0+4)/3 ≈ 1,67 satuan kuadrat. Underfitting biasanya buruk pada data latih dan baru, overfitting tampak baik pada data latih namun memburuk di data baru. K-fold bergantian memakai satu bagian sebagai validasi. Gunakan hasil validasi untuk tuning, dan sisakan data uji final untuk mengukur generalisasi."
+      ],
+      "source": "Diskusi 6 bagian IX–XI dan PDF Ketidakpastian, Etika dan Estetika Data"
+    },
+    {
+      "id": "teks",
+      "title": "Sesi 7 · Tugas 3: teks, VSM dan frekuensi",
+      "notes": [
+        "VSM mengubah dokumen menjadi vektor pada kosakata bersama. Tetapkan tokenisasi, huruf kecil, serta aturan stemming dan stopword. Pada tugas, pisahkan dengan spasi dan pertahankan bentuk kata. ‘Sejumlah’ dan ‘jumlah’ berbeda. Urutkan kosakata secara konsisten. Bobot biner = 1 jika kata muncul dan 0 jika tidak, sedangkan frekuensi menghitung pengulangan.",
+        "Kosakata sesuai urutan tugas: sejumlah, besar, penduduk, bekerja, sebagai, nelayan, pemerintah, mendata, jumlah, untuk, program, bantuan, sosial, peningkatan, di, kota, kerawanan. Ada 17 dimensi dan matriks dokumen × kata berukuran 3 × 17. Posisi bernilai 1: d1 = {1,2,3,4,5,6}, d2 = {3,7,8,9,10,11,12,13}, d3 = {2,3,9,13,14,15,16,17}. Posisi lain bernilai 0.",
+        "Panjang d1/d2/d3 = 6/8/8. Total 22 token, mean 22/3 ≈ 7,33, median 8, minimum 6, maksimum 8. Kata paling sering ‘penduduk’ muncul 3 kali. ‘Besar’, ‘jumlah’, dan ‘sosial’ masing-masing 2 kali, sisanya sekali. Rasio tipe terhadap token = 17/22 × 100% ≈ 77,27%. Vektor seperti ini mempertahankan keberadaan kata, tetapi kehilangan urutan kata."
+      ],
+      "source": "Tugas 3 / Sesi 7"
+    },
+    {
+      "id": "citra",
+      "title": "Sesi 8 · Data citra dan penerapan AI",
+      "notes": [
+        "Citra direpresentasikan sebagai piksel, misalnya matriks grayscale atau kanal RGB. Dalam contoh Tidal pada catatan, kamera bawah air dan computer vision membantu memantau pertumbuhan, biomassa, aktivitas makan, dan indikasi masalah kesehatan atau parasit. Manfaatnya mendukung keputusan pakan serta pemeriksaan. Kekeruhan, pencahayaan, posisi kamera, validasi ahli, dan kondisi lokasi memengaruhi keandalan.",
+        "Contoh lain: teks dan dokumen untuk pencarian serta analisis sentimen, suara untuk transkripsi, pengenalan citra untuk inspeksi, bisnis untuk prediksi permintaan, pendidikan untuk analisis risiko dan sistem tanya jawab, kehutanan untuk pemantauan, pertanian untuk deteksi hama dan irigasi, budaya untuk digitalisasi/restorasi, serta analisis emisi. Tinjau biaya, dampak pekerjaan, ketergantungan, hubungan sosial, bias, keamanan, dan privasi. Manusia menilai hasil untuk keputusan yang berdampak."
+      ],
+      "source": "Diskusi 8 dan Diskusi 6 bagian XIV–XVI, XVIII"
+    },
+    {
+      "id": "etika",
+      "title": "Lintas sesi · Ketidakpastian, etika dan penyajian",
+      "notes": [
+        "Ketidakpastian muncul ketika fenomena disederhanakan, direpresentasikan, dikuantifikasi, dan dianalisis. Contoh: data satu stasiun hujan untuk lokasi lain menimbulkan keterbatasan representasi. Identifikasi sumber seperti instrumen, variasi sampel, data hilang, atau asumsi model. Kuantifikasi sesuai tujuan, misalnya SD untuk sebaran dan interval kepercayaan untuk estimasi. Tampilkan dengan pita, error bar, warna, atau transparansi dengan legenda yang jelas.",
+        "Tentukan tujuan penggunaan, gunakan sumber yang bisa diperiksa, batasi data pribadi, minta persetujuan bila relevan, atur akses dan retensi, dan jelaskan tanggung jawab. Cantumkan atribusi dan syarat lisensi saat memakai karya orang lain. Buat grafik yang akurat dengan skala, warna dan label terbaca. Cek bias konfirmasi dan skala yang membesar-besarkan perbedaan. Susun narasi dari data ke informasi, pemahaman, dan keputusan, sesuai kebutuhan audiens.",
+        "Format jawaban esai hitungan: tulis data dan yang ditanya, rumus, substitusi, hasil dengan satuan, lalu interpretasi. Untuk analisis atau grafik, sebutkan tipe variabel, alasan metode, pola yang terlihat, dan batas kesimpulan."
+      ],
+      "source": "PDF Ketidakpastian, Etika dan Estetika Data, Diskusi 1, 4 dan 6"
+    }
+  ]
+}

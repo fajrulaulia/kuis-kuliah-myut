@@ -46,6 +46,11 @@ button { font: inherit; }
 .essay-answer { margin-left: 44px; }
 .essay-feedback { margin-left: 0; }
 .essay-explanation { white-space: pre-wrap; overflow-wrap: anywhere; }
+.study-guide nav { margin-bottom: 20px; padding: 14px 22px; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
+.study-guide h2 { margin: 0 0 8px; font-size: 19px; line-height: 1.4; }
+.study-guide nav ol { margin: 0; padding-left: 24px; }
+.study-guide nav a { color: var(--green); }
+.study-guide section { scroll-margin-top: 16px; }
 .answer-option { width: 100%; min-height: 46px; display: grid; grid-template-columns: 27px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 9px 12px; border: 1px solid #d5dcd6; border-radius: 5px; background: #fff; color: #29322c; text-align: left; line-height: 1.45; cursor: pointer; }
 .answer-option:hover { border-color: #819487; background: #f7f9f7; }
 .answer-option:focus-visible, .subject-link:focus-visible, .back-button:focus-visible, .home-link:focus-visible, .reset-button:focus-visible { outline: 3px solid #91bfa0; outline-offset: 2px; }
