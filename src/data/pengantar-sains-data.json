@@ -1,0 +1,352 @@
+[
+  {
+    "id": "stda4101-001",
+    "type": "essay",
+    "question": "Apa yang dimaksud insight data? Jelaskan tahapan memperolehnya.",
+    "explanation": "Insight adalah pemahaman bermakna dari analisis yang membantu menjawab masalah atau mengambil keputusan. Mulailah dengan mendefinisikan masalah dan pertanyaan; kumpulkan data yang relevan; eksplorasi dan bersihkan data; lakukan analisis atau pemodelan; sampaikan temuan lewat storytelling; lalu terapkan atau luncurkan hasil dan pantau dampaknya. Tahapan dapat diulang ketika ditemukan masalah kualitas data atau pertanyaan baru.",
+    "source": "Diskusi 1."
+  },
+  {
+    "id": "stda4101-002",
+    "type": "essay",
+    "question": "Berikan contoh proses insight untuk meningkatkan pendaftaran perguruan tinggi.",
+    "explanation": "Rumuskan pertanyaan, misalnya kanal mana yang menghasilkan pendaftar per biaya. Kumpulkan biaya dan jumlah pendaftar menurut kanal dan periode; periksa duplikasi, data hilang, dan kesamaan periode. Hitung pendaftar per biaya dan visualisasikan. Sampaikan hasil serta keterbatasan atribusi; uji strategi pada periode berikutnya. Hubungan yang terlihat belum otomatis membuktikan sebuah kanal menyebabkan pendaftaran.",
+    "source": "Diskusi 1 dan 4."
+  },
+  {
+    "id": "stda4101-003",
+    "type": "essay",
+    "question": "Bedakan data, informasi, dan insight menggunakan contoh pemasaran.",
+    "explanation": "Data adalah catatan mentah, misalnya biaya promosi dan jumlah pendaftar tiap bulan. Informasi adalah data yang telah diringkas, misalnya rata-rata pendaftar per bulan. Insight adalah pemahaman yang berguna untuk keputusan, misalnya kanal tertentu memiliki biaya per pendaftar lebih rendah pada periode yang diamati. Kesimpulan perlu mempertimbangkan kualitas dan konteks data.",
+    "source": "Diskusi 1 dan 4."
+  },
+  {
+    "id": "stda4101-004",
+    "type": "essay",
+    "question": "Mengapa pembersihan dan storytelling diperlukan?",
+    "explanation": "Pembersihan meninjau duplikasi, data hilang, format, dan nilai yang tidak wajar agar analisis tidak menyesatkan. Storytelling menyajikan pertanyaan, bukti, temuan, keterbatasan, dan tindakan yang mungkin kepada pembaca. Grafik saja tidak cukup jika satuan atau konteksnya tidak dijelaskan.",
+    "source": "Diskusi 1."
+  },
+  {
+    "id": "stda4101-005",
+    "type": "essay",
+    "question": "Nominal top up dibagi kecil, sedang, dan besar. Apa skala datanya?",
+    "explanation": "Kategori tersebut ordinal karena memiliki urutan kecil < sedang < besar. Kategori tidak menunjukkan jarak yang sama antara kelompok. Nominal rupiah sebelum dikelompokkan merupakan data kuantitatif rasio karena memiliki nol yang bermakna dan perbandingan nilai bermakna. Pastikan batas 1 juta dan 5 juta ditetapkan tegas agar kategori tidak tumpang tindih.",
+    "source": "Diskusi 2."
+  },
+  {
+    "id": "stda4101-006",
+    "type": "essay",
+    "question": "Bedakan nominal, ordinal, interval, dan rasio beserta contoh.",
+    "explanation": "Nominal adalah kategori tanpa urutan, seperti jenis dompet digital. Ordinal memiliki urutan, seperti kecil/sedang/besar. Interval memiliki jarak bermakna tetapi nol bukan ketiadaan mutlak, seperti suhu Celsius. Rasio memiliki nol bermakna, seperti jumlah transaksi atau rupiah. Operasi yang masuk akal bergantung pada skala datanya.",
+    "source": "Diskusi 2, skala pengukuran."
+  },
+  {
+    "id": "stda4101-007",
+    "type": "essay",
+    "question": "Bedakan statistika deskriptif dan inferensial.",
+    "explanation": "Deskriptif merangkum data yang diamati, misalnya mean dan histogram 100 anggaran. Inferensial menggunakan data sampel untuk menarik kesimpulan tentang populasi dengan ketidakpastian, misalnya menguji apakah rata-rata populasi melebihi 100 juta. Kesimpulan populasi bergantung pada desain pengambilan sampel dan asumsi analisis.",
+    "source": "Tugas 3 dan 5."
+  },
+  {
+    "id": "stda4101-008",
+    "type": "essay",
+    "question": "Hitung mean, median, dan modus data 2, 3, 3, 4, 8.",
+    "explanation": "Data sudah terurut dan jumlahnya 5. Mean = (2 + 3 + 3 + 4 + 8) / 5 = 4. Median adalah nilai ke-3, yaitu 3. Modus adalah nilai paling sering muncul, yaitu 3. Nilai 8 menarik mean ke atas.",
+    "source": "Tugas 3, ukuran pemusatan."
+  },
+  {
+    "id": "stda4101-009",
+    "type": "essay",
+    "question": "Hitung median data 3, 5, 7, 11.",
+    "explanation": "Karena n = 4, ambil dua nilai tengah (posisi 2 dan 3): 5 dan 7. Median = (5 + 7) / 2 = 6. Data harus diurutkan sebelum mencari posisi tengah.",
+    "source": "Tugas 3, median."
+  },
+  {
+    "id": "stda4101-010",
+    "type": "essay",
+    "question": "Apa perbedaan mean dan median ketika ada nilai ekstrem?",
+    "explanation": "Mean memakai seluruh nilai sehingga sensitif terhadap nilai ekstrem. Median bergantung pada posisi tengah dan biasanya lebih tahan terhadap nilai yang sangat besar atau kecil. Bandingkan keduanya dan periksa distribusi sebelum memilih ringkasan. Nilai ekstrem yang valid tidak otomatis boleh dihapus.",
+    "source": "Tugas 3, mean, median, dan distribusi."
+  },
+  {
+    "id": "stda4101-011",
+    "type": "essay",
+    "question": "Apa arti multimodal? Berikan contoh.",
+    "explanation": "Multimodal berarti ada beberapa nilai dengan frekuensi tertinggi yang sama. Pada data 1, 1, 2, 3, 3, modusnya 1 dan 3. Lembar jawaban anggaran mencatat modus 53, 97, 149, dan 159 juta; semuanya harus dibaca bersama frekuensi dan sebaran, bukan disimpulkan sebagai rata-rata.",
+    "source": "Tugas 3 dan lembar jawaban."
+  },
+  {
+    "id": "stda4101-012",
+    "type": "essay",
+    "question": "Hitung range anggaran minimum 51 dan maksimum 199 juta rupiah.",
+    "explanation": "Range = maksimum − minimum = 199 − 51 = 148 juta rupiah. Range mudah dihitung tetapi hanya memakai dua nilai ujung, sehingga sensitif terhadap nilai ekstrem.",
+    "source": "Lembar jawaban Tugas 3."
+  },
+  {
+    "id": "stda4101-013",
+    "type": "essay",
+    "question": "Hitung varians sampel dan simpangan baku sampel data 2, 4, 6.",
+    "explanation": "Mean = (2 + 4 + 6)/3 = 4. Selisih dari mean: −2, 0, 2; kuadratnya 4, 0, 4 dan jumlahnya 8. Varians sampel memakai pembagi n−1: s² = 8/(3−1) = 4. Simpangan baku sampel s = √4 = 2. Varians memakai satuan kuadrat, simpangan baku kembali ke satuan data.",
+    "source": "Tugas 3, varians dan deviasi standar."
+  },
+  {
+    "id": "stda4101-014",
+    "type": "essay",
+    "question": "Mengapa varians populasi dan varians sampel dapat berbeda?",
+    "explanation": "Varians populasi menghitung jumlah kuadrat selisih dari rata-rata populasi lalu membaginya dengan N. Varians sampel yang biasa digunakan untuk memperkirakan varians populasi membagi jumlah kuadrat selisih dari rata-rata sampel dengan n−1. Penggunaan pembagi harus sesuai tujuan; pada dataset Anda catatan deskriptif memakai simpangan baku sekitar 41,64, sedangkan uji t memakai simpangan baku sampel 41,8469.",
+    "source": "Tugas 3 dan 5."
+  },
+  {
+    "id": "stda4101-015",
+    "type": "essay",
+    "question": "Apa kegunaan histogram dan bagaimana membacanya?",
+    "explanation": "Histogram menunjukkan distribusi satu variabel numerik dengan mengelompokkan nilai dalam interval. Sumbu mendatar adalah interval nilai dan sumbu tegak frekuensi. Amati konsentrasi, bentuk, rentang, celah, serta kemungkinan nilai ekstrem; ukuran interval dapat mengubah penampilan. Pada catatan Anda, kelompok sekitar 139,8–154,6 juta berisi 15 observasi.",
+    "source": "Tugas 3 dan lembar jawaban."
+  },
+  {
+    "id": "stda4101-016",
+    "type": "essay",
+    "question": "Mengapa mean saja tidak cukup menggambarkan data?",
+    "explanation": "Dua kelompok dapat memiliki mean sama tetapi penyebaran dan bentuk distribusi berbeda. Misalnya 4, 4, 4 dan 1, 4, 7 sama-sama memiliki mean 4, tetapi range masing-masing 0 dan 6. Tambahkan median, rentang, simpangan baku, dan visualisasi sesuai pertanyaan.",
+    "source": "Tugas 3, hubungan pemusatan dan penyebaran."
+  },
+  {
+    "id": "stda4101-017",
+    "type": "essay",
+    "question": "Bedakan eksplorasi univariat dan multivariat.",
+    "explanation": "Univariat menelaah satu variabel, misalnya distribusi anggaran pemasaran dengan mean dan histogram. Multivariat menelaah beberapa variabel atau hubungannya, misalnya anggaran, kunjungan, dan pendaftar. Keduanya dapat dipakai berurutan: pahami variabel satu per satu, kemudian analisis hubungannya.",
+    "source": "Tugas 3, eksplorasi univariat dan multivariat."
+  },
+  {
+    "id": "stda4101-018",
+    "type": "essay",
+    "question": "Grafik apa yang cocok membandingkan efektivitas iklan digital, baliho, dan spanduk?",
+    "explanation": "Grafik batang cocok untuk membandingkan satu ukuran yang konsisten antar kategori, misalnya pendaftar per juta rupiah pada periode yang sama. Labeli sumbu, satuan, periode, dan sumber. Pengukuran harus memakai definisi dan cara atribusi yang sama; batang tertinggi tidak dengan sendirinya membuktikan sebab-akibat.",
+    "source": "Diskusi 4."
+  },
+  {
+    "id": "stda4101-019",
+    "type": "essay",
+    "question": "Kapan grafik garis dan scatter plot digunakan?",
+    "explanation": "Grafik garis cocok untuk melihat perubahan dari waktu ke waktu, misalnya pendaftar per bulan. Scatter plot memperlihatkan hubungan dua variabel numerik, misalnya anggaran dan jumlah pendaftar; setiap titik mewakili satu observasi. Periksa pencilan dan pola, serta hindari menyatakan korelasi sebagai kausalitas.",
+    "source": "Diskusi 4 dan materi visualisasi hubungan variabel."
+  },
+  {
+    "id": "stda4101-020",
+    "type": "essay",
+    "question": "Bedakan probability sampling dan non-probability sampling.",
+    "explanation": "Pada probability sampling, peluang pemilihan setiap unit diketahui dan dapat digunakan dalam inferensi desain sampel; contoh acak sederhana. Pada non-probability sampling, peluang tersebut tidak diketahui; contoh responden yang dipilih karena mudah dijangkau. Cara pemilihan memengaruhi bias dan batas generalisasi.",
+    "source": "Tugas 3, sampling."
+  },
+  {
+    "id": "stda4101-021",
+    "type": "essay",
+    "question": "Rumuskan hipotesis untuk menguji apakah rata-rata populasi melebihi 100 juta.",
+    "explanation": "Definisikan μ sebagai rata-rata anggaran populasi dalam juta rupiah. Hipotesis nol H₀: μ ≤ 100; hipotesis alternatif H₁: μ > 100. Karena alternatif menyatakan lebih besar, gunakan uji satu sisi kanan. Perhitungan dilakukan pada batas H₀, yaitu μ₀ = 100.",
+    "source": "Tugas 5, soal 1."
+  },
+  {
+    "id": "stda4101-022",
+    "type": "essay",
+    "question": "Kapan uji t satu sampel digunakan dalam soal tersebut?",
+    "explanation": "Gunakan uji t satu sampel untuk menguji rata-rata satu populasi terhadap nilai acuan ketika simpangan baku populasi tidak diketahui dan diperkirakan dari sampel. Perhatikan independensi pengamatan, cara sampling, dan kecukupan asumsi distribusi; n = 100 tidak dengan sendirinya memperbaiki sampel yang bias.",
+    "source": "Tugas 5 dan lembar jawaban."
+  },
+  {
+    "id": "stda4101-023",
+    "type": "essay",
+    "question": "Hitung statistik uji t dari catatan tugas Anda.",
+    "explanation": "Diketahui n = 100, rata-rata sampel x̄ = 127,16, s = 41,8469, dan μ₀ = 100 juta. Rumusnya:\n\nt = (x̄ − μ₀) / (s / √n)\n  = (127,16 − 100) / (41,8469 / √100)\n  = 27,16 / 4,18469\n  ≈ 6,4903\n\nAngka 4,18469 merupakan standard error, bukan simpangan baku sampel.",
+    "source": "Tugas 5, soal 2."
+  },
+  {
+    "id": "stda4101-024",
+    "type": "essay",
+    "question": "Tentukan keputusan pada α = 5% berdasarkan nilai kritis.",
+    "explanation": "Derajat kebebasan df = n − 1 = 99. Untuk uji sisi kanan pada α = 0,05, catatan memperoleh t kritis ≈ 1,6604. Aturan: tolak H₀ bila t > 1,6604. Karena 6,4903 > 1,6604, tolak H₀. Artinya, pada asumsi uji dan desain sampel yang layak, terdapat bukti statistik bahwa rata-rata populasi lebih dari 100 juta.",
+    "source": "Tugas 5, soal 3–4."
+  },
+  {
+    "id": "stda4101-025",
+    "type": "essay",
+    "question": "Apa arti taraf signifikansi dan p-value? Apa kesalahan umum dalam kesimpulan?",
+    "explanation": "α = 0,05 adalah batas risiko kesalahan jenis I yang ditetapkan sebelum pengujian: menolak H₀ padahal H₀ benar, dalam kerangka pengujian. P-value adalah probabilitas memperoleh statistik setidaknya se-ekstrem hasil yang diamati jika model H₀ dan asumsi uji benar. P-value bukan probabilitas bahwa H₀ benar. Gagal menolak H₀ juga bukan bukti bahwa H₀ pasti benar.",
+    "source": "Tugas 3, uji hipotesis; Tugas 5."
+  },
+  {
+    "id": "stda4101-026",
+    "type": "essay",
+    "question": "Jelaskan hubungan AI, machine learning, dan deep learning.",
+    "explanation": "AI adalah bidang yang membangun sistem untuk tugas yang memerlukan kemampuan seperti pengenalan, keputusan, atau perencanaan. Machine learning adalah bagian AI yang mempelajari pola dari data. Deep learning adalah bagian ML yang menggunakan jaringan saraf berlapis. Tidak semua AI menggunakan ML, dan tidak semua ML menggunakan deep learning.",
+    "source": "Diskusi 6, bagian I dan IX."
+  },
+  {
+    "id": "stda4101-027",
+    "type": "essay",
+    "question": "Bedakan fitur dan label.",
+    "explanation": "Fitur adalah masukan yang digunakan model, misalnya curah hujan dan suhu. Label atau target adalah keluaran yang ingin diprediksi, misalnya luas lahan terbakar. Pilih fitur yang tersedia saat prediksi dan hindari kebocoran informasi dari masa depan.",
+    "source": "Diskusi 6, data, feature, dan label."
+  },
+  {
+    "id": "stda4101-028",
+    "type": "essay",
+    "question": "Bedakan supervised, unsupervised, dan semi-supervised learning.",
+    "explanation": "Supervised belajar dari data berlabel, seperti contoh kelulusan dengan status diketahui. Unsupervised mencari struktur dalam data tanpa label, seperti kelompok kebiasaan belajar. Semi-supervised memanfaatkan sedikit data berlabel bersama data tanpa label. Pilihan metode mengikuti pertanyaan dan jenis data.",
+    "source": "Diskusi 6, bagian II, V, dan VII."
+  },
+  {
+    "id": "stda4101-029",
+    "type": "essay",
+    "question": "Bedakan regresi dan klasifikasi dengan contoh.",
+    "explanation": "Regresi memprediksi nilai numerik, misalnya luas lahan terbakar. Klasifikasi memprediksi kategori, misalnya risiko tinggi atau rendah. Logistic regression meskipun namanya mengandung regresi lazim digunakan untuk klasifikasi probabilitas kelas.",
+    "source": "Diskusi 6, bagian III–IV."
+  },
+  {
+    "id": "stda4101-030",
+    "type": "essay",
+    "question": "Hitung prediksi regresi linear sederhana ŷ = 5 + 2x jika x = 4.",
+    "explanation": "Masukkan nilai x ke persamaan: ŷ = 5 + 2(4) = 5 + 8 = 13. Intersep 5 adalah prediksi pada x = 0; koefisien 2 adalah perubahan prediksi untuk kenaikan satu satuan x, pada model ini. Maknanya harus ditafsirkan sesuai satuan dan cakupan data.",
+    "source": "Diskusi 6, regresi linear sederhana."
+  },
+  {
+    "id": "stda4101-031",
+    "type": "essay",
+    "question": "Apakah regresi dapat digunakan bila hubungan hujan, suhu, dan luas lahan terbakar belum diketahui?",
+    "explanation": "Dapat, dengan mengumpulkan data dan mengeksplorasi pola terlebih dahulu. Regresi linear berganda dapat menjadi model awal jika bentuk linear layak; decision tree regression dapat memodelkan hubungan yang lebih kompleks. Pisahkan data uji dan bandingkan performa serta asumsi. Model tetap perlu diuji dan korelasi tidak otomatis menunjukkan sebab-akibat.",
+    "source": "Lembar Jawaban Diskusi 6."
+  },
+  {
+    "id": "stda4101-032",
+    "type": "essay",
+    "question": "Jelaskan cara kerja KNN untuk klasifikasi.",
+    "explanation": "Tentukan k, hitung jarak dari data baru ke data latih, pilih k tetangga terdekat, lalu gunakan mayoritas labelnya. Contoh k = 3 dengan label A, A, B menghasilkan prediksi A. Skala fitur dan pilihan k memengaruhi jarak dan hasil, sehingga perlu dievaluasi.",
+    "source": "Diskusi 6, K-Nearest Neighbors."
+  },
+  {
+    "id": "stda4101-033",
+    "type": "essay",
+    "question": "Apa perbedaan decision tree dan random forest?",
+    "explanation": "Decision tree memecah data menjadi cabang berdasarkan aturan; hasilnya relatif mudah dijelaskan tetapi dapat overfit. Random forest menggabungkan banyak pohon yang dibangun dengan variasi data dan fitur, lalu menggabungkan prediksi. Gabungan dapat mengurangi varians, tetapi biasanya kurang mudah dijelaskan daripada satu pohon.",
+    "source": "Diskusi 6, regresi dan klasifikasi."
+  },
+  {
+    "id": "stda4101-034",
+    "type": "essay",
+    "question": "Apa tujuan clustering? Bagaimana ide dasar K-means?",
+    "explanation": "Clustering mengelompokkan data berdasarkan kemiripan tanpa label kelas yang sudah tersedia, misalnya segmentasi kebiasaan belajar. K-means memilih k pusat, menempatkan titik ke pusat terdekat, menghitung ulang pusat, dan mengulang sampai berhenti. Hasil dipengaruhi skala fitur, pemilihan k, dan inisialisasi.",
+    "source": "Diskusi 6, bagian V."
+  },
+  {
+    "id": "stda4101-035",
+    "type": "essay",
+    "question": "Mengapa data dibagi menjadi data latih dan data uji?",
+    "explanation": "Data latih digunakan membangun model; data uji yang disisihkan digunakan memperkirakan kinerja pada data baru. Pemilihan model atau penyetelan dilakukan memakai data validasi atau cross-validation, bukan berulang kali menggunakan data uji. Pembersihan atau normalisasi yang belajar parameter juga harus dipelajari dari data latih untuk mencegah kebocoran.",
+    "source": "Diskusi 6, persiapan dan evaluasi model."
+  },
+  {
+    "id": "stda4101-036",
+    "type": "essay",
+    "question": "Hitung accuracy, precision, dan recall: TP = 8, FP = 2, FN = 4, TN = 6.",
+    "explanation": "Total = 8 + 2 + 4 + 6 = 20. Accuracy = (TP + TN)/total = (8 + 6)/20 = 70%. Precision = TP/(TP + FP) = 8/10 = 80%. Recall = TP/(TP + FN) = 8/12 ≈ 66,67%. Precision menjawab ketepatan prediksi positif; recall menjawab proporsi positif sebenarnya yang berhasil ditemukan.",
+    "source": "Diskusi 6, evaluasi model."
+  },
+  {
+    "id": "stda4101-037",
+    "type": "essay",
+    "question": "Hitung MSE jika nilai aktual 2, 4, 6 dan prediksi 3, 4, 4.",
+    "explanation": "Galat prediksi − aktual adalah 1, 0, −2; kuadratnya 1, 0, 4. MSE = (1 + 0 + 4)/3 = 5/3 ≈ 1,67 dalam satuan kuadrat target. Semakin rendah MSE pada data uji yang sama, semakin kecil rata-rata kuadrat galat.",
+    "source": "Diskusi 6, Mean Squared Error."
+  },
+  {
+    "id": "stda4101-038",
+    "type": "essay",
+    "question": "Bedakan overfitting dan underfitting.",
+    "explanation": "Underfitting terjadi ketika model terlalu sederhana dan gagal menangkap pola penting; kinerja latih dan uji dapat sama-sama buruk. Overfitting terjadi ketika model terlalu mengikuti data latih sehingga kinerja pada data baru memburuk. Gunakan evaluasi terpisah, cross-validation, penyederhanaan atau regularisasi, dan data yang relevan sesuai penyebab.",
+    "source": "Diskusi 6, evaluasi dan kualitas model."
+  },
+  {
+    "id": "stda4101-039",
+    "type": "essay",
+    "question": "Apa itu Vector Space Model dan bagaimana menentukan dimensinya?",
+    "explanation": "VSM merepresentasikan setiap dokumen sebagai vektor angka dalam ruang dengan dimensi bersama. Buat aturan tokenisasi, kumpulkan kosakata unik, lalu tetapkan satu dimensi per istilah. Pada tugas Anda, tanpa stemming dan tanpa penghapusan stopword, tiga dokumen berisi 22 kemunculan kata dan 17 kata unik, sehingga setiap vektor memiliki 17 komponen. “Sejumlah” dan “jumlah” diperlakukan sebagai kata berbeda.",
+    "source": "Tugas 7, soal 1."
+  },
+  {
+    "id": "stda4101-040",
+    "type": "essay",
+    "question": "Susun vektor biner dari tiga dokumen pada tugas Anda.",
+    "explanation": "Gunakan urutan kosakata: sejumlah, besar, penduduk, bekerja, sebagai, nelayan, pemerintah, mendata, jumlah, untuk, program, bantuan, sosial, peningkatan, di, kota, kerawanan. Beri nilai 1 jika kata muncul dan 0 jika tidak:\n\nd1 = (1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0)\nd2 = (0,0,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0)\nd3 = (0,1,1,0,0,0,0,0,1,0,0,0,1,1,1,1,1)\n\nMatriks dokumen-kata berukuran 3 × 17. Urutan kosakata boleh berbeda bila konsisten untuk semua dokumen.",
+    "source": "Tugas 7, soal 2."
+  },
+  {
+    "id": "stda4101-041",
+    "type": "essay",
+    "question": "Apa perbedaan bobot biner dan frekuensi kata?",
+    "explanation": "Bobot biner hanya mencatat keberadaan: satu kali atau lima kali dalam dokumen sama-sama bernilai 1. Frekuensi menghitung banyak kemunculan. Pada tiga dokumen tugas Anda, “penduduk” muncul di setiap dokumen, sehingga bobot binernya (1,1,1) dan frekuensi keseluruhannya 3.",
+    "source": "Tugas 7, tabel bobot dan frekuensi."
+  },
+  {
+    "id": "stda4101-042",
+    "type": "essay",
+    "question": "Hitung rata-rata panjang dokumen dan persentase kata unik pada tugas teks.",
+    "explanation": "Panjang dokumen adalah 6, 8, dan 8 kata. Rata-rata = (6 + 8 + 8)/3 = 22/3 ≈ 7,33 kata; median = 8. Perbandingan kosakata unik terhadap seluruh kemunculan = (17/22) × 100% ≈ 77,27%. Hasil mengikuti tokenisasi dalam tugas dan bukan persentase dokumen unik.",
+    "source": "Tugas 7, analisis deskriptif."
+  },
+  {
+    "id": "stda4101-043",
+    "type": "essay",
+    "question": "Apa yang dimaksud data citra dan bagaimana contohnya di perikanan?",
+    "explanation": "Data citra merepresentasikan informasi visual dalam piksel. Pada contoh diskusi, kamera bawah air dan computer vision digunakan untuk memantau ikan, seperti pertumbuhan, perilaku makan, dan indikasi kondisi kesehatan. Informasi tersebut dapat membantu pengelola mengambil keputusan, tetapi kualitas gambar dan kondisi air memengaruhi hasil.",
+    "source": "Diskusi 8, contoh Tidal."
+  },
+  {
+    "id": "stda4101-044",
+    "type": "essay",
+    "question": "Sebutkan manfaat dan keterbatasan analisis citra untuk budidaya ikan.",
+    "explanation": "Manfaatnya meliputi pemantauan lebih rutin, estimasi biomassa, dan dukungan identifikasi kondisi yang memerlukan pemeriksaan. Keterbatasannya meliputi pencahayaan, kekeruhan, kualitas kamera, biaya, dan kesalahan model. Hasil otomatis sebaiknya ditinjau dalam konteks lapangan dan tidak dianggap selalu benar.",
+    "source": "Diskusi 8."
+  },
+  {
+    "id": "stda4101-045",
+    "type": "essay",
+    "question": "Bagaimana menyampaikan hasil analisis secara etis dan bertanggung jawab?",
+    "explanation": "Jelaskan sumber data, metode, satuan, keterbatasan sampel, ketidakpastian, dan keputusan pembersihan. Gunakan grafik yang tidak menyesatkan dan lindungi informasi pribadi sesuai kebutuhan. Jika data hanya menunjukkan hubungan, katakan “berkaitan” dan hindari mengklaim sebab-akibat tanpa rancangan yang mendukung. Model juga perlu diperiksa potensi bias serta dampaknya pada pihak yang dianalisis.",
+    "source": "materi visualisasi, ketidakpastian dan etika; Diskusi 6."
+  },
+  {
+    "id": "stda4101-046",
+    "type": "essay",
+    "question": "Apa perbedaan data numerik diskrit dan kontinu?",
+    "explanation": "Data diskrit berasal dari hitungan, misalnya jumlah mahasiswa 0, 1, 2, dan seterusnya. Data kontinu diperoleh dari pengukuran dan dapat mengambil nilai pada suatu rentang, misalnya waktu atau tinggi badan. Pilihan grafik dan teknik analisis disesuaikan dengan tipe data dan pertanyaan.",
+    "source": "PDF 5.1 Data Tabular dan Numerik, hlm. 4; PDF 5.2 Analisis Data Numerik, hlm. 3."
+  },
+  {
+    "id": "stda4101-047",
+    "type": "essay",
+    "question": "Hitung trirata jika kuartil bawah 4, median 6, dan kuartil atas 10.",
+    "explanation": "Rumus trirata adalah (Q1 + 2 × median + Q3)/4. Substitusi: (4 + 2 × 6 + 10)/4 = 26/4 = 6,5. Trirata merangkum pusat distribusi dengan memberi bobot dua kali pada median. Nilai kuartil sendiri dapat bergantung pada metode perhitungan yang ditetapkan.",
+    "source": "PDF 5.3 Statistik Deskriptif, hlm. 5."
+  },
+  {
+    "id": "stda4101-048",
+    "type": "essay",
+    "question": "Apa fungsi boxplot dan apa makna skewness?",
+    "explanation": "Boxplot merangkum median, kuartil, dan penyebaran serta membantu menandai nilai yang mungkin ekstrem berdasarkan aturan yang dipilih. Skewness menggambarkan kemencengan distribusi: ekor panjang ke kanan disebut kemencengan positif dan ke kiri negatif. Plot dan ukuran statistik perlu ditinjau bersama; data simetris belum tentu berdistribusi normal.",
+    "source": "PDF 5.2 Analisis Data Numerik, hlm. 7; PDF 5.3 Statistik Deskriptif, hlm. 8."
+  },
+  {
+    "id": "stda4101-049",
+    "type": "essay",
+    "question": "Apa yang ditunjukkan kurva ROC dan AUROC?",
+    "explanation": "ROC menggambarkan true positive rate atau recall terhadap false positive rate pada berbagai ambang klasifikasi. AUROC adalah luas di bawah kurva tersebut dan merangkum kemampuan model mengurutkan kasus positif di atas kasus negatif; nilai lebih tinggi menunjukkan pemisahan yang lebih baik dalam konteks tersebut. AUROC tidak menentukan ambang keputusan terbaik dan perlu dilengkapi metrik yang sesuai dampak kesalahan.",
+    "source": "PDF Ketidakpastian, Etika dan Estetika Data, hlm. 7–8."
+  },
+  {
+    "id": "stda4101-050",
+    "type": "essay",
+    "question": "Bagaimana ketidakpastian dan lisensi memengaruhi penyajian data?",
+    "explanation": "Identifikasi sumber ketidakpastian seperti galat pengukuran, variasi sampel, dan asumsi; ukur jika memungkinkan, misalnya menggunakan interval kepercayaan, lalu jelaskan atau tampilkan pada grafik. Periksa izin pemakaian data dan gambar. Contohnya, CC BY-ND mensyaratkan atribusi dan tidak mengizinkan distribusi karya turunan; baca lisensi lengkap sebelum menggunakan materi.",
+    "source": "PDF Ketidakpastian, Etika dan Estetika Data, hlm. 3–4 dan 11–14."
+  }
+]

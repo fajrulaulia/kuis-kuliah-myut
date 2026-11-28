@@ -102,6 +102,18 @@ function App() {
           {orderedQuestions.length === 0 ? <p className="empty-state">Belum ada soal untuk mata kuliah ini.</p> : (
             <ol className="question-list">
               {orderedQuestions.map((question, index) => {
+                if (question.type === 'essay') {
+                  const revealed = answers[question.id] === true;
+                  return (
+                    <li className="question-card" key={question.id}>
+                      <div className="question-heading"><span className="list-number">{index + 1}.</span><h2>{question.question}</h2></div>
+                      <div className="essay-answer">
+                        <button className="reset-button" aria-expanded={revealed} onClick={() => answerQuestion(question.id, !revealed)}>{revealed ? 'Sembunyikan pembahasan' : 'Lihat jawaban dan pembahasan'}</button>
+                        {revealed && <div className="feedback essay-feedback"><h3>Jawaban dan pembahasan</h3><p className="essay-explanation">{question.explanation}</p><p className="source">Sumber: {question.source}</p></div>}
+                      </div>
+                    </li>
+                  );
+                }
                 const selected = answers[question.id];
                 const answered = selected !== undefined;
                 const correct = selected === question.answerIndex;

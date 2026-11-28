@@ -376,5 +376,327 @@
     "answerIndex": 2,
     "explanation": "Kegiatan pascainsiden mendokumentasikan penanganan dan menghasilkan rekomendasi untuk mencegah pengulangan dan memperbaiki respons.",
     "source": "Diskusi Sesi 8 — Lessons Learned"
+  },
+  {
+    "id": "keamanan-sistem-informasi-028",
+    "topic": "CIA",
+    "question": "Sistem pembayaran dapat diakses, tetapi nominal transaksi berubah tanpa izin. Aspek mana yang dilanggar?",
+    "options": [
+      "Kapasitas jaringan",
+      "Ketersediaan layanan",
+      "Kerahasiaan kunci",
+      "Integritas data"
+    ],
+    "answerIndex": 3,
+    "explanation": "Integritas menyangkut keakuratan dan perlindungan dari perubahan data tanpa wewenang.",
+    "source": "Tugas Sesi 3 — Integrity"
+  },
+  {
+    "id": "keamanan-sistem-informasi-029",
+    "topic": "Penilaian risiko",
+    "question": "Apa langkah awal pendekatan OCTAVE yang dijelaskan dalam tugas?",
+    "options": [
+      "Mengidentifikasi dan memeringkat aset informasi penting",
+      "Menghapus seluruh aset yang dimiliki",
+      "Menonaktifkan semua pelatihan pengguna",
+      "Menganggap semua ancaman sama sekali tidak mungkin"
+    ],
+    "answerIndex": 0,
+    "explanation": "Catatan menguraikan identifikasi dan pemeringkatan aset, pertimbangan ancaman, serta analisis kerentanan.",
+    "source": "Tugas Sesi 3 — Proses dan Prosedur Mitigasi"
+  },
+  {
+    "id": "keamanan-sistem-informasi-030",
+    "topic": "Penilaian risiko",
+    "question": "Apa tujuan vulnerability assessment?",
+    "options": [
+      "Memastikan tidak ada risiko yang tersisa",
+      "Memeriksa kelemahan secara sistematis untuk menentukan mitigasi",
+      "Mengganti semua kebijakan dengan kata sandi",
+      "Menghitung biaya pemasaran tanpa melihat sistem"
+    ],
+    "answerIndex": 1,
+    "explanation": "Penilaian kerentanan menelaah kontrol, kebijakan, dan prosedur untuk menemukan kelemahan serta mendukung mitigasi.",
+    "source": "Tugas Sesi 3 — Proses dan Prosedur Mitigasi"
+  },
+  {
+    "id": "keamanan-sistem-informasi-031",
+    "topic": "Pertahanan berlapis",
+    "question": "Mengapa keamanan berlapis berguna?",
+    "options": [
+      "Kontrol akses tidak lagi diperlukan",
+      "Satu lapisan menjamin seluruh serangan tidak mungkin terjadi",
+      "Beberapa kontrol dapat mengurangi dampak ketika satu kontrol gagal",
+      "Organisasi tidak lagi memerlukan pemantauan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lapisan seperti akses, patch, pemantauan, dan cadangan saling melengkapi; tidak ada satu kontrol yang mencakup seluruh risiko.",
+    "source": "Diskusi Sesi 1 dan Tugas Sesi 3 — Keamanan Berlapis"
+  },
+  {
+    "id": "keamanan-sistem-informasi-032",
+    "topic": "Fungsi hash",
+    "question": "Apa yang dimaksud collision pada fungsi hash?",
+    "options": [
+      "Data terenkripsi dikirim melalui jaringan",
+      "Satu masukan selalu menghasilkan dua ukuran hash berbeda",
+      "Kunci privat berubah menjadi sertifikat",
+      "Dua masukan berbeda menghasilkan nilai hash yang sama"
+    ],
+    "answerIndex": 3,
+    "explanation": "Collision terjadi ketika dua masukan berbeda menghasilkan digest yang sama; collision resistance berupaya membuatnya sulit ditemukan.",
+    "source": "Tugas Sesi 3 — Cryptographic Hash Function"
+  },
+  {
+    "id": "keamanan-sistem-informasi-033",
+    "topic": "PKI",
+    "question": "Apa fungsi sertifikat digital dalam PKI?",
+    "options": [
+      "Membantu mengaitkan identitas dengan kunci publik",
+      "Menyimpan semua kata sandi pengguna secara terbuka",
+      "Menggantikan seluruh perangkat jaringan",
+      "Menjamin pesan selalu tersedia"
+    ],
+    "answerIndex": 0,
+    "explanation": "PKI mengelola sertifikat dan kepercayaan identitas serta kunci publik, termasuk penerbitan dan pencabutan sertifikat.",
+    "source": "Diskusi Sesi 2 — Public Key Infrastructure"
+  },
+  {
+    "id": "keamanan-sistem-informasi-034",
+    "topic": "Kriptografi",
+    "question": "Apa manfaat tanda tangan digital terhadap pesan?",
+    "options": [
+      "Membuat pesan otomatis rahasia tanpa enkripsi",
+      "Mendukung autentikasi pengirim dan pemeriksaan integritas pesan",
+      "Menjamin jaringan tidak pernah terputus",
+      "Menghapus kebutuhan perlindungan kunci privat"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tanda tangan digital membantu autentikasi dan integritas; kerahasiaan memerlukan mekanisme perlindungan lain seperti enkripsi.",
+    "source": "Diskusi Sesi 2 — Digital Signature"
+  },
+  {
+    "id": "keamanan-sistem-informasi-035",
+    "topic": "Keamanan login",
+    "question": "Apa yang dimaksud user enumeration?",
+    "options": [
+      "Pencadangan data pengguna secara rutin",
+      "Pengguna memperbarui profil secara sah",
+      "Informasi respons aplikasi membantu membedakan akun yang ada dan yang tidak ada",
+      "Administrator menghapus akun yang tidak aktif"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pesan login yang berbeda untuk nama pengguna dan kata sandi dapat membantu pihak lain mengenali akun valid.",
+    "source": "Tugas Sesi 3 — Kerentanan Autentikasi"
+  },
+  {
+    "id": "keamanan-sistem-informasi-036",
+    "topic": "Patch management",
+    "question": "Apa tujuan patch management?",
+    "options": [
+      "Menghilangkan kebutuhan pengujian perubahan",
+      "Menjamin semua ancaman berhenti tanpa kontrol lain",
+      "Mengganti seluruh data dengan data baru",
+      "Mengelola penerapan pembaruan untuk mengurangi kelemahan perangkat lunak"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pembaruan keamanan menutup kelemahan yang diketahui; prioritas, pengujian, dan pemantauan tetap penting.",
+    "source": "Tugas Sesi 3 — Patch Management"
+  },
+  {
+    "id": "keamanan-sistem-informasi-037",
+    "topic": "HTTP",
+    "question": "Bagaimana interaksi dasar HTTP berlangsung?",
+    "options": [
+      "Klien mengirim permintaan dan server mengirim respons",
+      "Server menyimpan seluruh informasi di sertifikat",
+      "Klien tidak pernah mengirim data ke server",
+      "HTTP otomatis menghapus semua cookies"
+    ],
+    "answerIndex": 0,
+    "explanation": "Diskusi menjelaskan komunikasi browser dan webserver melalui request dan response.",
+    "source": "Diskusi Sesi 4 — HTTP"
+  },
+  {
+    "id": "keamanan-sistem-informasi-038",
+    "topic": "Proxy",
+    "question": "Apa contoh penggunaan proxy yang sah?",
+    "options": [
+      "Mengganti autentikasi setiap aplikasi secara otomatis",
+      "Memfilter dan memantau lalu lintas sesuai kebijakan",
+      "Menjamin seluruh situs bebas penipuan",
+      "Menyimpan kunci privat semua pengguna dalam teks terbuka"
+    ],
+    "answerIndex": 1,
+    "explanation": "Proxy dapat melakukan filtering, monitoring, dan fungsi lain sesuai konfigurasi organisasi.",
+    "source": "Diskusi Sesi 4 — Proxy"
+  },
+  {
+    "id": "keamanan-sistem-informasi-039",
+    "topic": "Cookies",
+    "question": "Apa perbedaan cookie sesi dan cookie persisten?",
+    "options": [
+      "Cookie persisten tidak dapat membawa data",
+      "Cookie sesi selalu disimpan selamanya",
+      "Cookie sesi umumnya berakhir dengan sesi browser; cookie persisten memiliki masa berlaku tertentu",
+      "Keduanya otomatis mengenkripsi semua komunikasi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cookie sesi dan persisten dibedakan oleh masa berlaku; perilaku aktual bergantung pada browser dan atribut cookie.",
+    "source": "Tugas Sesi 5 — Jenis Cookies"
+  },
+  {
+    "id": "keamanan-sistem-informasi-040",
+    "topic": "Keamanan web",
+    "question": "Bagaimana XSS dapat mengancam sesi pengguna?",
+    "options": [
+      "XSS menjamin sertifikat tetap sah",
+      "XSS otomatis mematikan semua basis data",
+      "XSS hanya dapat terjadi pada kabel jaringan",
+      "Skrip berbahaya dapat mencoba menyalahgunakan sesi atau membaca data yang dapat diakses skrip"
+    ],
+    "answerIndex": 3,
+    "explanation": "XSS memungkinkan skrip tidak sah berjalan pada konteks halaman; HttpOnly membantu mengurangi akses skrip ke cookie tertentu.",
+    "source": "Tugas Sesi 5 — Risiko Keamanan Cookies"
+  },
+  {
+    "id": "keamanan-sistem-informasi-041",
+    "topic": "SQL injection",
+    "question": "Mengapa parameterized query mengurangi risiko SQL injection?",
+    "options": [
+      "Nilai masukan dipisahkan dari struktur perintah SQL",
+      "Semua masukan otomatis menjadi nama tabel",
+      "Basis data berhenti melakukan validasi",
+      "Aplikasi tidak lagi membutuhkan hak akses"
+    ],
+    "answerIndex": 0,
+    "explanation": "Parameterization memisahkan data dari struktur query dan mencegah masukan diperlakukan sebagai bagian dari sintaks SQL.",
+    "source": "Tugas Sesi 5 — Prepared Statement"
+  },
+  {
+    "id": "keamanan-sistem-informasi-042",
+    "topic": "OSINT",
+    "question": "Contoh sumber terbuka yang dapat dipakai dalam pengumpulan informasi adalah ...",
+    "options": [
+      "Kunci privat yang dicuri dari server",
+      "Situs organisasi dan informasi publik domain",
+      "Kredensial rahasia yang diperoleh tanpa izin",
+      "Isi percakapan pribadi yang diretas"
+    ],
+    "answerIndex": 1,
+    "explanation": "OSINT berfokus pada informasi yang tersedia dari sumber terbuka seperti situs publik, mesin pencari, dan data domain.",
+    "source": "Tugas Sesi 5 — Teknik OSINT"
+  },
+  {
+    "id": "keamanan-sistem-informasi-043",
+    "topic": "Wi-Fi",
+    "question": "Mengapa WPA2 transition mode masih memerlukan perhatian keamanan?",
+    "options": [
+      "WPA3 otomatis memperbaiki semua perangkat lama",
+      "Mode transisi menghapus semua autentikasi pada setiap perangkat",
+      "Koneksi yang memakai WPA2 masih membawa risiko mekanisme WPA2",
+      "Mode transisi membuat koneksi tidak menggunakan radio"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mode transisi mempertahankan kompatibilitas WPA2 dan WPA3; mekanisme lama tetap perlu diamankan.",
+    "source": "Tugas Sesi 7 — WPA2 dan WPA3"
+  },
+  {
+    "id": "keamanan-sistem-informasi-044",
+    "topic": "Wi-Fi publik",
+    "question": "Apa yang dilindungi HTTPS dengan validasi sertifikat yang benar ketika menggunakan Wi-Fi publik?",
+    "options": [
+      "Semua aplikasi otomatis aman dari malware",
+      "Semua pengguna pasti tidak dapat tertipu halaman palsu",
+      "Nama jaringan Wi-Fi pasti asli",
+      "Isi komunikasi dengan server dari pembacaan dan perubahan langsung oleh perantara jaringan"
+    ],
+    "answerIndex": 3,
+    "explanation": "TLS yang divalidasi dengan benar melindungi kanal ke server yang sesuai, tetapi tidak menghilangkan risiko phishing.",
+    "source": "Tugas Sesi 7 — Evil Twin dan HTTPS"
+  },
+  {
+    "id": "keamanan-sistem-informasi-045",
+    "topic": "SOC",
+    "question": "Mengapa sinkronisasi waktu penting pada analisis log?",
+    "options": [
+      "Agar urutan kejadian dari berbagai perangkat dapat dibandingkan",
+      "Agar semua log menjadi terenkripsi otomatis",
+      "Agar insiden tidak perlu diperiksa",
+      "Agar alarm selalu menunjukkan serangan yang pasti"
+    ],
+    "answerIndex": 0,
+    "explanation": "Waktu yang selaras membantu korelasi dan rekonstruksi kejadian dari beberapa sumber log.",
+    "source": "Tugas Sesi 7 — Analisis Network Security Data"
+  },
+  {
+    "id": "keamanan-sistem-informasi-046",
+    "topic": "SOC",
+    "question": "Apa tujuan normalisasi log dalam SIEM?",
+    "options": [
+      "Menghapus semua catatan kegagalan login",
+      "Menyelaraskan format data dari berbagai sumber untuk dianalisis",
+      "Mengganti log dengan angka acak",
+      "Menonaktifkan data dari perangkat jaringan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Normalisasi membuat informasi seperti waktu, alamat sumber, dan jenis kejadian lebih mudah dikorelasikan.",
+    "source": "Tugas Sesi 7 — Normalisasi dan Pengolahan Data"
+  },
+  {
+    "id": "keamanan-sistem-informasi-047",
+    "topic": "SOC",
+    "question": "Apa yang dimaksud false positive pada peringatan keamanan?",
+    "options": [
+      "Seluruh log yang diarsipkan dengan benar",
+      "Ancaman nyata yang berhasil ditangani",
+      "Aktivitas yang ditandai sebagai ancaman tetapi setelah diperiksa bukan ancaman terkait",
+      "Sistem yang memiliki cadangan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Analis perlu memvalidasi peringatan dengan konteks dan bukti sebelum menentukan apakah insiden benar-benar terjadi.",
+    "source": "Tugas Sesi 7 — Validasi dan Prioritas Insiden"
+  },
+  {
+    "id": "keamanan-sistem-informasi-048",
+    "topic": "Respons insiden",
+    "question": "Apa tujuan eradication setelah containment?",
+    "options": [
+      "Menunda pemulihan selamanya",
+      "Menerima semua koneksi mencurigakan lagi",
+      "Menghapus bukti sebelum investigasi",
+      "Menghilangkan penyebab atau komponen ancaman dari sistem terdampak"
+    ],
+    "answerIndex": 3,
+    "explanation": "Eradication menangani ancaman seperti komponen berbahaya atau kelemahan yang dimanfaatkan sebelum pemulihan terkendali.",
+    "source": "Diskusi Sesi 8 — Eradication"
+  },
+  {
+    "id": "keamanan-sistem-informasi-049",
+    "topic": "Respons insiden",
+    "question": "Apa yang dilakukan pada tahap recovery?",
+    "options": [
+      "Memulihkan layanan dan memantau sistem setelah ancaman ditangani",
+      "Menyerahkan kunci privat ke pihak tidak dikenal",
+      "Menghentikan seluruh pencadangan permanen",
+      "Menutup laporan sebelum layanan dipulihkan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Recovery mengembalikan layanan secara terkendali, misalnya dari cadangan yang diperiksa, disertai pemantauan.",
+    "source": "Diskusi Sesi 8 — Recovery"
+  },
+  {
+    "id": "keamanan-sistem-informasi-050",
+    "topic": "Respons insiden",
+    "question": "Mengapa log dan bukti perlu dipertahankan saat menangani insiden?",
+    "options": [
+      "Agar penyerang dapat mengubahnya",
+      "Untuk mendukung investigasi, rekonstruksi kejadian, dan evaluasi",
+      "Agar organisasi tidak perlu mengetahui sumber masalah",
+      "Untuk menggantikan semua tindakan pemulihan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bukti dan log mendukung analisis cakupan, urutan kejadian, tindakan penanganan, dan pembelajaran pascainsiden.",
+    "source": "Diskusi Sesi 8 dan Tugas Sesi 7 — Bukti Insiden"
   }
 ]

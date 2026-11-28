@@ -376,5 +376,327 @@
     "answerIndex": 2,
     "explanation": "Penilaian membantu memahami kondisi proses pengelolaan layanan dan menyusun langkah peningkatan sesuai kemampuan organisasi.",
     "source": "Diskusi Sesi 8 — FitSM-6 dan Kematangan Proses"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-028",
+    "topic": "Pelanggan layanan",
+    "question": "Menurut contoh diskusi UT, siapa yang dapat dipandang sebagai pelanggan eksternal layanan?",
+    "options": [
+      "Tutor sebagai pegawai yang menggunakan sistem internal",
+      "Unit TI internal yang menyediakan layanan",
+      "Tim administrasi di organisasi yang sama",
+      "Mahasiswa sebagai penerima layanan dari luar organisasi penyedia"
+    ],
+    "answerIndex": 3,
+    "explanation": "Catatan menempatkan mahasiswa sebagai contoh pelanggan eksternal dalam konteks yang dijelaskan.",
+    "source": "Diskusi Sesi 1 — Pelanggan Internal dan Eksternal"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-029",
+    "topic": "Pengukuran proses",
+    "question": "Mengapa measurability penting dalam layanan?",
+    "options": [
+      "Hasil proses dapat diukur dan digunakan untuk evaluasi perbaikan",
+      "Semua keputusan dapat dibuat tanpa indikator",
+      "Masukan pengguna tidak lagi diperlukan",
+      "Indikator menjamin tidak ada gangguan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pengukuran yang relevan memungkinkan hasil dibandingkan dengan tujuan dan membantu menentukan perbaikan.",
+    "source": "Diskusi Sesi 1 — Measurability"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-030",
+    "topic": "Strategi layanan",
+    "question": "Dalam software house, bagaimana service strategy membantu pengembangan?",
+    "options": [
+      "Menggantikan seluruh kegiatan pengembangan teknis",
+      "Menghubungkan kebutuhan bisnis klien dengan nilai layanan perangkat lunak",
+      "Menentukan warna logo tanpa mempertimbangkan pengguna",
+      "Menghapus kebutuhan komunikasi dengan klien"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diskusi menghubungkan strategi layanan, kebutuhan bisnis, dan nilai yang diberikan kepada klien software house.",
+    "source": "Diskusi Sesi 2 — Service Strategy di Tempat Kerja"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-031",
+    "topic": "Nilai layanan",
+    "question": "Fitur akses kelas online yang memungkinkan mahasiswa mengikuti pembelajaran termasuk contoh ...",
+    "options": [
+      "Problem karena merupakan penyebab insiden",
+      "Warranty karena selalu menjamin tidak ada gangguan",
+      "Utility karena memberikan fungsi yang dibutuhkan",
+      "SLA karena setiap fitur adalah kontrak"
+    ],
+    "answerIndex": 2,
+    "explanation": "Utility berkaitan dengan manfaat atau fungsi layanan untuk hasil yang ingin dicapai pelanggan.",
+    "source": "Tugas Sesi 3 — Utility"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-032",
+    "topic": "Nilai layanan",
+    "question": "Ketersediaan dan kontinuitas layanan internet termasuk pertimbangan ...",
+    "options": [
+      "Business case saja",
+      "Utility semata",
+      "Klasifikasi teks",
+      "Warranty"
+    ],
+    "answerIndex": 3,
+    "explanation": "Warranty berkaitan dengan kepastian kegunaan tersedia sesuai kebutuhan, termasuk availability, capacity, continuity, dan security.",
+    "source": "Tugas Sesi 3 — Warranty"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-033",
+    "topic": "P4",
+    "question": "Pada tutorial online, penyedia internet eksternal termasuk unsur ...",
+    "options": [
+      "Partners",
+      "People internal",
+      "Process",
+      "Service desk internal"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pihak eksternal yang menyediakan koneksi atau layanan penunjang dapat menjadi partner universitas.",
+    "source": "Tugas Sesi 3 — Partners"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-034",
+    "topic": "P4",
+    "question": "Pada tutorial online, aplikasi LMS dan infrastruktur termasuk unsur ...",
+    "options": [
+      "Partners",
+      "Products",
+      "Hanya people",
+      "Problem management"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dalam contoh tugas, products mencakup layanan, teknologi, dan alat seperti aplikasi serta infrastruktur.",
+    "source": "Tugas Sesi 3 — Products"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-035",
+    "topic": "Proses bisnis",
+    "question": "Apa contoh urutan proses bisnis pembelajaran daring pada tugas?",
+    "options": [
+      "Pendaftaran domain tanpa pembelajaran",
+      "Pembelian perangkat, pembuangan data, dan penghapusan pengguna saja",
+      "Materi, diskusi, pengumpulan tugas, penilaian, dan umpan balik",
+      "Penutupan layanan sebelum materi disediakan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Catatan memandang pembelajaran daring sebagai rangkaian aktivitas yang saling berkaitan untuk menghasilkan layanan.",
+    "source": "Tugas Sesi 3 — Proses Bisnis Tutorial Online"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-036",
+    "topic": "Transisi layanan",
+    "question": "Apa tujuan service validation and testing dalam transisi?",
+    "options": [
+      "Menghentikan komunikasi dengan pengguna",
+      "Menghilangkan kebutuhan pengelolaan perubahan",
+      "Menjamin tidak ada biaya operasional",
+      "Memeriksa kesiapan dan kesesuaian layanan sebelum atau selama penerapan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Validasi dan pengujian mendukung penerapan layanan sesuai kebutuhan dan membantu mengurangi risiko.",
+    "source": "Diskusi Sesi 4 — Transisi Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-037",
+    "topic": "Transisi layanan",
+    "question": "Mengapa fitur yang dapat dinonaktifkan sementara bermanfaat saat rilis?",
+    "options": [
+      "Menyediakan opsi penanganan jika fitur mengalami gangguan",
+      "Menjamin semua layanan lain tidak membutuhkan pengujian",
+      "Menggantikan pencatatan perubahan",
+      "Membuktikan setiap fitur bebas kesalahan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Diskusi mengaitkan konfigurasi fitur dengan exit solution untuk mengurangi dampak kegagalan setelah perubahan.",
+    "source": "Diskusi Sesi 4 — Exit Solution"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-038",
+    "topic": "Manajemen insiden",
+    "question": "Apa yang dilakukan setelah insiden dicatat?",
+    "options": [
+      "Menghapus laporan sebelum diagnosis",
+      "Mengategorikan dan memprioritaskan berdasarkan dampak serta urgensi",
+      "Menutup kasus tanpa menghubungi pengguna",
+      "Menganggap semua gangguan memiliki penyebab yang sama"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kategorisasi membantu penentuan penanganan dan prioritas mempertimbangkan impact serta urgency.",
+    "source": "Tugas Sesi 5 — Tahapan Insiden"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-039",
+    "topic": "Manajemen insiden",
+    "question": "Kapan eskalasi diperlukan dalam penanganan insiden?",
+    "options": [
+      "Hanya setelah seluruh dokumentasi dihapus",
+      "Setiap laporan harus langsung ditutup",
+      "Ketika petugas awal tidak dapat menyelesaikan sesuai kewenangan atau kemampuan",
+      "Saat pengguna belum melaporkan gangguan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Eskalasi meneruskan insiden kepada pihak yang memiliki kemampuan atau kewenangan yang sesuai.",
+    "source": "Tugas Sesi 5 — Penanganan Insiden"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-040",
+    "topic": "SLA",
+    "question": "Manakah contoh ukuran SLA yang dapat diuji?",
+    "options": [
+      "Semua pengguna pasti puas setiap waktu",
+      "Layanan selalu bagus menurut semua orang",
+      "Petugas bekerja secepat mungkin tanpa batas yang jelas",
+      "Persentase ketersediaan layanan selama periode yang didefinisikan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Target SLA sebaiknya terukur dan memiliki definisi periode serta cara pengukuran yang disepakati.",
+    "source": "Tugas Sesi 5 — Implementasi SLA"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-041",
+    "topic": "Problem management",
+    "question": "Apa contoh problem management reaktif?",
+    "options": [
+      "Menyelidiki akar penyebab setelah gangguan berulang terjadi",
+      "Mengukur tren untuk mencegah gangguan yang belum terjadi",
+      "Menghapus semua tiket tanpa analisis",
+      "Menyusun katalog produk baru tanpa data insiden"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pendekatan reaktif menyelidiki masalah setelah kejadian; pendekatan proaktif mencari potensi masalah sebelumnya.",
+    "source": "Tugas Sesi 5 — Proactive dan Reactive Problem Management"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-042",
+    "topic": "CSI",
+    "question": "Apa tujuan continual service improvement?",
+    "options": [
+      "Memastikan layanan tidak perlu lagi diukur",
+      "Mengevaluasi dan meningkatkan layanan secara berkelanjutan sesuai kebutuhan bisnis",
+      "Mempertahankan setiap proses tanpa evaluasi",
+      "Membatasi perbaikan hanya pada perangkat keras"
+    ],
+    "answerIndex": 1,
+    "explanation": "CSI melibatkan pengukuran, evaluasi, analisis peluang, perencanaan, pelaksanaan, dan pelaporan perbaikan.",
+    "source": "Diskusi Sesi 6 — Peningkatan Layanan Berkelanjutan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-043",
+    "topic": "CSI",
+    "question": "Mengapa masukan pengguna dibutuhkan dalam evaluasi layanan?",
+    "options": [
+      "Menjamin setiap usulan langsung diterapkan",
+      "Menghapus perlunya pengukuran pencapaian",
+      "Membantu mengetahui apakah hasil layanan memenuhi kebutuhan pengguna",
+      "Menggantikan seluruh tanggung jawab penyedia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Masukan pengguna melengkapi data capaian SLA dan membantu menentukan peluang perbaikan.",
+    "source": "Diskusi Sesi 6 — Penyesuaian Portofolio"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-044",
+    "topic": "PDCA",
+    "question": "Pada siklus PDCA, apa yang dilakukan dalam tahap Check?",
+    "options": [
+      "Langsung mengganti semua tujuan sebelum melihat hasil",
+      "Membuat perubahan tanpa rencana",
+      "Menghentikan pengukuran untuk selamanya",
+      "Membandingkan hasil penerapan dengan tujuan dan mengkaji temuan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Check memeriksa hasil perubahan; tahap Act menggunakan temuan untuk menetapkan atau menyesuaikan tindakan berikutnya.",
+    "source": "Diskusi Sesi 6 — PDCA"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-045",
+    "topic": "ITIL",
+    "question": "Bagaimana ITIL dapat membantu koordinasi antarunit?",
+    "options": [
+      "Dengan memperjelas proses dan tanggung jawab lintas fungsi",
+      "Dengan menghapus kebutuhan komunikasi",
+      "Dengan menjamin semua insiden hilang",
+      "Dengan mewajibkan semua organisasi memiliki struktur identik"
+    ],
+    "answerIndex": 0,
+    "explanation": "Praktik layanan yang terdefinisi dapat membantu unit bekerja terpadu dan mengurangi hambatan koordinasi.",
+    "source": "Tugas Sesi 7 — Keuntungan ITIL"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-046",
+    "topic": "Service desk",
+    "question": "Apa persamaan service desk dan help desk menurut catatan?",
+    "options": [
+      "Keduanya hanya mengelola kontrak gedung",
+      "Keduanya membantu pengguna ketika mengalami kendala layanan TI",
+      "Keduanya selalu unit yang terpisah",
+      "Keduanya tidak berhubungan dengan pengguna"
+    ],
+    "answerIndex": 1,
+    "explanation": "Keduanya mendukung pengguna; cakupan service desk dapat lebih luas dalam koordinasi layanan.",
+    "source": "Tugas Sesi 7 — Service Desk dan Help Desk"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-047",
+    "topic": "Katalog layanan",
+    "question": "Apa contoh layanan yang dapat dimasukkan ke katalog TI universitas?",
+    "options": [
+      "Seluruh laporan pribadi tanpa pembatasan",
+      "Daftar kata sandi pribadi semua mahasiswa",
+      "Pemulihan akun, LMS, email universitas, dan jaringan kampus",
+      "Hanya nama vendor tanpa deskripsi layanan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Katalog dapat memuat layanan dan informasi cara akses, pengguna yang berhak, serta dukungan yang tersedia.",
+    "source": "Tugas Sesi 7 — Contoh Katalog Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-048",
+    "topic": "FitSM",
+    "question": "Apa karakteristik FitSM yang ditekankan dalam materi?",
+    "options": [
+      "Jaminan bahwa tidak ada gangguan layanan",
+      "Standar enkripsi jaringan nirkabel",
+      "Metode untuk menghapus semua dokumentasi",
+      "Pendekatan manajemen layanan yang ringan dan fleksibel"
+    ],
+    "answerIndex": 3,
+    "explanation": "Catatan menjelaskan FitSM sebagai alternatif pengelolaan layanan yang ringan dan fleksibel sesuai kebutuhan organisasi.",
+    "source": "Diskusi Sesi 8 — Perbedaan FitSM dan ITIL"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-049",
+    "topic": "FitSM",
+    "question": "Faktor apa yang perlu dipertimbangkan sebelum mengubah pendekatan ITSM?",
+    "options": [
+      "Kebutuhan layanan, sumber daya, kompleksitas proses, dan dampak perubahan",
+      "Nama kerangka saja tanpa menilai pengguna",
+      "Menghapus seluruh proses yang berjalan baik",
+      "Mengikuti tren tanpa memeriksa kemampuan organisasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Diskusi menekankan evaluasi kebutuhan, biaya, waktu, tenaga, dan kompleksitas sebelum mempertimbangkan transisi.",
+    "source": "Diskusi Sesi 8 — Transisi ke FitSM"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-050",
+    "topic": "Siklus layanan",
+    "question": "Mengapa perbaikan layanan tidak terbatas pada operasi saja?",
+    "options": [
+      "Strategi dan desain tidak memengaruhi layanan",
+      "Peluang perbaikan dapat ditemukan pada strategi, desain, transisi, dan operasi",
+      "Perbaikan hanya boleh dilakukan setelah sistem dihentikan",
+      "Operasi tidak perlu diukur"
+    ],
+    "answerIndex": 1,
+    "explanation": "CSI membahas peningkatan pada berbagai tahap siklus layanan dan aset yang mendukungnya.",
+    "source": "Diskusi Sesi 6 — Perbaikan Seluruh Aspek Layanan"
   }
 ]
