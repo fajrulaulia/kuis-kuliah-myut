@@ -1,0 +1,266 @@
+[
+  {
+    "id": "stda4101-051",
+    "type": "essay",
+    "topic": "Tugas 1 — pemusatan dan sebaran",
+    "question": "Anggaran pemasaran (juta rupiah) untuk 5 institusi adalah 6, 8, 8, 10, 13. Hitung mean, median, modus, dan range; tuliskan langkahnya.",
+    "explanation": "Urutkan data: 6, 8, 8, 10, 13.\nMean = jumlah data ÷ n = 45 ÷ 5 = 9 juta.\nMedian = 8 juta; diambil dari nilai tengah.\nModus = 8 juta, yaitu nilai yang paling sering muncul.\nRange = 13 − 6 = 7 juta.",
+    "source": "Tugas 1 / Sesi 3 — ukuran pemusatan dan penyebaran; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-052",
+    "type": "essay",
+    "topic": "Tugas 1 — pemusatan dan sebaran",
+    "question": "Anggaran pemasaran (juta rupiah) untuk 6 institusi adalah 20, 25, 25, 30, 35, 45. Hitung mean, median, modus, dan range; tuliskan langkahnya.",
+    "explanation": "Urutkan data: 20, 25, 25, 30, 35, 45.\nMean = jumlah data ÷ n = 180 ÷ 6 = 30 juta.\nMedian = 27,5 juta; diambil dari rata-rata dua nilai tengah.\nModus = 25 juta, yaitu nilai yang paling sering muncul.\nRange = 45 − 20 = 25 juta.",
+    "source": "Tugas 1 / Sesi 3 — ukuran pemusatan dan penyebaran; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-053",
+    "type": "essay",
+    "topic": "Tugas 1 — pemusatan dan sebaran",
+    "question": "Anggaran pemasaran (juta rupiah) untuk 5 institusi adalah 40, 45, 50, 55, 60. Hitung mean, median, modus, dan range; tuliskan langkahnya.",
+    "explanation": "Urutkan data: 40, 45, 50, 55, 60.\nMean = jumlah data ÷ n = 250 ÷ 5 = 50 juta.\nMedian = 50 juta; diambil dari nilai tengah.\nModus = 40, 45, 50, 55, 60 juta, yaitu nilai yang paling sering muncul.\nRange = 60 − 40 = 20 juta.",
+    "source": "Tugas 1 / Sesi 3 — ukuran pemusatan dan penyebaran; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-054",
+    "type": "essay",
+    "topic": "Tugas 1 — pemusatan dan sebaran",
+    "question": "Anggaran pemasaran (juta rupiah) untuk 6 institusi adalah 12, 12, 15, 18, 18, 21. Hitung mean, median, modus, dan range; tuliskan langkahnya.",
+    "explanation": "Urutkan data: 12, 12, 15, 18, 18, 21.\nMean = jumlah data ÷ n = 96 ÷ 6 = 16 juta.\nMedian = 16,5 juta; diambil dari rata-rata dua nilai tengah.\nModus = 12, 18 juta, yaitu nilai yang paling sering muncul.\nRange = 21 − 12 = 9 juta.",
+    "source": "Tugas 1 / Sesi 3 — ukuran pemusatan dan penyebaran; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-055",
+    "type": "essay",
+    "topic": "Tugas 1 — varians sampel",
+    "question": "Data anggaran (juta rupiah): 2, 4, 6. Anggap data sebagai sampel; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (2 + 4 + 6) ÷ 3 = 4 juta.\n2. Jumlah kuadrat selisih = (2 − 4)² + (4 − 4)² + (6 − 4)² = 8.\n3. Varians sampel memakai pembagi n − 1 = 8 ÷ 2 = 4 juta².\n4. Simpangan baku = √4 = 2 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-056",
+    "type": "essay",
+    "topic": "Tugas 1 — varians sampel",
+    "question": "Data anggaran (juta rupiah): 3, 5, 7, 9. Anggap data sebagai sampel; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (3 + 5 + 7 + 9) ÷ 4 = 6 juta.\n2. Jumlah kuadrat selisih = (3 − 6)² + (5 − 6)² + (7 − 6)² + (9 − 6)² = 20.\n3. Varians sampel memakai pembagi n − 1 = 20 ÷ 3 = 6,6667 juta².\n4. Simpangan baku = √6,6667 = 2,582 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-057",
+    "type": "essay",
+    "topic": "Tugas 1 — varians sampel",
+    "question": "Data anggaran (juta rupiah): 10, 12, 14, 16, 18. Anggap data sebagai sampel; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (10 + 12 + 14 + 16 + 18) ÷ 5 = 14 juta.\n2. Jumlah kuadrat selisih = (10 − 14)² + (12 − 14)² + (14 − 14)² + (16 − 14)² + (18 − 14)² = 40.\n3. Varians sampel memakai pembagi n − 1 = 40 ÷ 4 = 10 juta².\n4. Simpangan baku = √10 = 3,1623 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-058",
+    "type": "essay",
+    "topic": "Tugas 1 — varians sampel",
+    "question": "Data anggaran (juta rupiah): 4, 4, 6, 6. Anggap data sebagai sampel; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (4 + 4 + 6 + 6) ÷ 4 = 5 juta.\n2. Jumlah kuadrat selisih = (4 − 5)² + (4 − 5)² + (6 − 5)² + (6 − 5)² = 4.\n3. Varians sampel memakai pembagi n − 1 = 4 ÷ 3 = 1,3333 juta².\n4. Simpangan baku = √1,3333 = 1,1547 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-059",
+    "type": "essay",
+    "topic": "Tugas 1 — varians populasi",
+    "question": "Data anggaran (juta rupiah): 5, 10, 15, 20, 25. Anggap data sebagai populasi; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (5 + 10 + 15 + 20 + 25) ÷ 5 = 15 juta.\n2. Jumlah kuadrat selisih = (5 − 15)² + (10 − 15)² + (15 − 15)² + (20 − 15)² + (25 − 15)² = 250.\n3. Varians populasi memakai pembagi N = 250 ÷ 5 = 50 juta².\n4. Simpangan baku = √50 = 7,0711 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-060",
+    "type": "essay",
+    "topic": "Tugas 1 — varians populasi",
+    "question": "Data anggaran (juta rupiah): 8, 10, 12, 14, 16. Anggap data sebagai populasi; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (8 + 10 + 12 + 14 + 16) ÷ 5 = 12 juta.\n2. Jumlah kuadrat selisih = (8 − 12)² + (10 − 12)² + (12 − 12)² + (14 − 12)² + (16 − 12)² = 40.\n3. Varians populasi memakai pembagi N = 40 ÷ 5 = 8 juta².\n4. Simpangan baku = √8 = 2,8284 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-061",
+    "type": "essay",
+    "topic": "Tugas 1 — varians populasi",
+    "question": "Data anggaran (juta rupiah): 10, 20, 20, 30, 40. Anggap data sebagai populasi; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (10 + 20 + 20 + 30 + 40) ÷ 5 = 24 juta.\n2. Jumlah kuadrat selisih = (10 − 24)² + (20 − 24)² + (20 − 24)² + (30 − 24)² + (40 − 24)² = 520.\n3. Varians populasi memakai pembagi N = 520 ÷ 5 = 104 juta².\n4. Simpangan baku = √104 = 10,198 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-062",
+    "type": "essay",
+    "topic": "Tugas 1 — varians populasi",
+    "question": "Data anggaran (juta rupiah): 15, 20, 25, 30, 35. Anggap data sebagai populasi; hitung mean, varians, dan simpangan baku dengan menunjukkan rumus dan substitusi.",
+    "explanation": "1. Mean = (15 + 20 + 25 + 30 + 35) ÷ 5 = 25 juta.\n2. Jumlah kuadrat selisih = (15 − 25)² + (20 − 25)² + (25 − 25)² + (30 − 25)² + (35 − 25)² = 250.\n3. Varians populasi memakai pembagi N = 250 ÷ 5 = 50 juta².\n4. Simpangan baku = √50 = 7,0711 juta. Pembulatan sampai 4 desimal.",
+    "source": "Tugas 1 / Sesi 3 — varians dan deviasi standar; data latihan orisinal"
+  },
+  {
+    "id": "stda4101-063",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 25 institusi memiliki rata-rata anggaran 112 juta dan simpangan baku sampel 20 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7109 untuk df = 24. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 24.\nStandard error = s/√n = 20/√25 = 4 juta.\nt = (x̄ − μ₀)/(s/√n) = (112 − 100)/4 = 3.\nBandingkan 3 dengan t kritis 1,7109: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-064",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 16 institusi memiliki rata-rata anggaran 108 juta dan simpangan baku sampel 16 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7531 untuk df = 15. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 15.\nStandard error = s/√n = 16/√16 = 4 juta.\nt = (x̄ − μ₀)/(s/√n) = (108 − 100)/4 = 2.\nBandingkan 2 dengan t kritis 1,7531: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-065",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 36 institusi memiliki rata-rata anggaran 104 juta dan simpangan baku sampel 18 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,6896 untuk df = 35. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 35.\nStandard error = s/√n = 18/√36 = 3 juta.\nt = (x̄ − μ₀)/(s/√n) = (104 − 100)/3 = 1,3333.\nBandingkan 1,3333 dengan t kritis 1,6896: gagal menolak H₀. Pada α = 5%, belum terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-066",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 25 institusi memiliki rata-rata anggaran 105 juta dan simpangan baku sampel 25 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7109 untuk df = 24. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 24.\nStandard error = s/√n = 25/√25 = 5 juta.\nt = (x̄ − μ₀)/(s/√n) = (105 − 100)/5 = 1.\nBandingkan 1 dengan t kritis 1,7109: gagal menolak H₀. Pada α = 5%, belum terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-067",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 16 institusi memiliki rata-rata anggaran 98 juta dan simpangan baku sampel 12 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7531 untuk df = 15. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 15.\nStandard error = s/√n = 12/√16 = 3 juta.\nt = (x̄ − μ₀)/(s/√n) = (98 − 100)/3 = -0,6667.\nBandingkan -0,6667 dengan t kritis 1,7531: gagal menolak H₀. Pada α = 5%, belum terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-068",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 49 institusi memiliki rata-rata anggaran 106 juta dan simpangan baku sampel 21 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,6772 untuk df = 48. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 48.\nStandard error = s/√n = 21/√49 = 3 juta.\nt = (x̄ − μ₀)/(s/√n) = (106 − 100)/3 = 2.\nBandingkan 2 dengan t kritis 1,6772: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-069",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 9 institusi memiliki rata-rata anggaran 112 juta dan simpangan baku sampel 12 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,8595 untuk df = 8. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 8.\nStandard error = s/√n = 12/√9 = 4 juta.\nt = (x̄ − μ₀)/(s/√n) = (112 − 100)/4 = 3.\nBandingkan 3 dengan t kritis 1,8595: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-070",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 36 institusi memiliki rata-rata anggaran 110 juta dan simpangan baku sampel 30 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,6896 untuk df = 35. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 35.\nStandard error = s/√n = 30/√36 = 5 juta.\nt = (x̄ − μ₀)/(s/√n) = (110 − 100)/5 = 2.\nBandingkan 2 dengan t kritis 1,6896: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-071",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 25 institusi memiliki rata-rata anggaran 120 juta dan simpangan baku sampel 40 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7109 untuk df = 24. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 24.\nStandard error = s/√n = 40/√25 = 8 juta.\nt = (x̄ − μ₀)/(s/√n) = (120 − 100)/8 = 2,5.\nBandingkan 2,5 dengan t kritis 1,7109: tolak H₀. Pada α = 5%, terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-072",
+    "type": "essay",
+    "topic": "Tugas 2 — uji t satu sampel",
+    "question": "Sampel 16 institusi memiliki rata-rata anggaran 103 juta dan simpangan baku sampel 20 juta. Uji H₀: μ ≤ 100 juta terhadap H₁: μ > 100 juta pada α = 5%. Diberikan t kritis satu sisi kanan = 1,7531 untuk df = 15. Hitung t, putuskan, dan jelaskan.",
+    "explanation": "H₀: μ ≤ 100 juta; H₁: μ > 100 juta, sehingga uji satu sisi kanan.\nDerajat kebebasan = n − 1 = 15.\nStandard error = s/√n = 20/√16 = 5 juta.\nt = (x̄ − μ₀)/(s/√n) = (103 − 100)/5 = 0,6.\nBandingkan 0,6 dengan t kritis 1,7531: gagal menolak H₀. Pada α = 5%, belum terdapat bukti yang cukup bahwa rata-rata populasi lebih dari 100 juta, dengan asumsi uji terpenuhi.",
+    "source": "Tugas 2 / Sesi 5 — uji t satu sampel; angka soal latihan orisinal"
+  },
+  {
+    "id": "stda4101-073",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"nelayan menangkap ikan\"; d2 = \"ikan hidup di laut\"; d3 = \"nelayan hidup dekat laut\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: nelayan, menangkap, ikan, hidup, di, laut, dekat.\n2. Jumlah kata unik = 7, sehingga dimensi = 7 dan ukuran matriks = 3 × 7.\nd1 = (1, 1, 1, 0, 0, 0, 0)\nd2 = (0, 0, 1, 1, 1, 1, 0)\nd3 = (1, 0, 0, 1, 0, 1, 1)\n3. Panjang dokumen = 3, 4, 4; total kemunculan = 11; rata-rata = 11/3 = 3,6667 kata.\nFrekuensi tertinggi = 2, untuk kata: nelayan, ikan, hidup, laut. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-074",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"data kampus data mahasiswa\"; d2 = \"mahasiswa belajar data\"; d3 = \"kampus mendukung belajar\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: data, kampus, mahasiswa, belajar, mendukung.\n2. Jumlah kata unik = 5, sehingga dimensi = 5 dan ukuran matriks = 3 × 5.\nd1 = (1, 1, 1, 0, 0)\nd2 = (1, 0, 1, 1, 0)\nd3 = (0, 1, 0, 1, 1)\n3. Panjang dokumen = 4, 3, 3; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 3, untuk kata: data. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-075",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"ikan hidup di laut\"; d2 = \"nelayan menangkap ikan\"; d3 = \"laut mendukung nelayan\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: ikan, hidup, di, laut, nelayan, menangkap, mendukung.\n2. Jumlah kata unik = 7, sehingga dimensi = 7 dan ukuran matriks = 3 × 7.\nd1 = (1, 1, 1, 1, 0, 0, 0)\nd2 = (1, 0, 0, 0, 1, 1, 0)\nd3 = (0, 0, 0, 1, 1, 0, 1)\n3. Panjang dokumen = 4, 3, 3; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 2, untuk kata: ikan, laut, nelayan. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-076",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"promosi kampus digital\"; d2 = \"kampus menerima mahasiswa\"; d3 = \"promosi digital menarik mahasiswa\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: promosi, kampus, digital, menerima, mahasiswa, menarik.\n2. Jumlah kata unik = 6, sehingga dimensi = 6 dan ukuran matriks = 3 × 6.\nd1 = (1, 1, 1, 0, 0, 0)\nd2 = (0, 1, 0, 1, 1, 0)\nd3 = (1, 0, 1, 0, 1, 1)\n3. Panjang dokumen = 3, 3, 4; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 2, untuk kata: promosi, kampus, digital, mahasiswa. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-077",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"hujan turun di kota\"; d2 = \"suhu kota meningkat\"; d3 = \"hujan menurunkan suhu\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: hujan, turun, di, kota, suhu, meningkat, menurunkan.\n2. Jumlah kata unik = 7, sehingga dimensi = 7 dan ukuran matriks = 3 × 7.\nd1 = (1, 1, 1, 1, 0, 0, 0)\nd2 = (0, 0, 0, 1, 1, 1, 0)\nd3 = (1, 0, 0, 0, 1, 0, 1)\n3. Panjang dokumen = 4, 3, 3; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 2, untuk kata: hujan, kota, suhu. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-078",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"belajar data bersama\"; d2 = \"belajar mesin dengan data\"; d3 = \"mesin membantu manusia\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: belajar, data, bersama, mesin, dengan, membantu, manusia.\n2. Jumlah kata unik = 7, sehingga dimensi = 7 dan ukuran matriks = 3 × 7.\nd1 = (1, 1, 1, 0, 0, 0, 0)\nd2 = (1, 1, 0, 1, 1, 0, 0)\nd3 = (0, 0, 0, 1, 0, 1, 1)\n3. Panjang dokumen = 3, 4, 3; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 2, untuk kata: belajar, data, mesin. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-079",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"tutor memberi materi\"; d2 = \"mahasiswa membaca materi\"; d3 = \"tutor membantu mahasiswa\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: tutor, memberi, materi, mahasiswa, membaca, membantu.\n2. Jumlah kata unik = 6, sehingga dimensi = 6 dan ukuran matriks = 3 × 6.\nd1 = (1, 1, 1, 0, 0, 0)\nd2 = (0, 0, 1, 1, 1, 0)\nd3 = (1, 0, 0, 1, 0, 1)\n3. Panjang dokumen = 3, 3, 3; total kemunculan = 9; rata-rata = 9/3 = 3 kata.\nFrekuensi tertinggi = 2, untuk kata: tutor, materi, mahasiswa. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-080",
+    "type": "essay",
+    "topic": "Tugas 3 — VSM dan frekuensi",
+    "question": "Diberikan tiga dokumen: d1 = \"ikan ikan berenang\"; d2 = \"ikan sehat berenang cepat\"; d3 = \"nelayan menjaga ikan\". Pisahkan kata berdasarkan spasi tanpa stemming atau menghapus kata. Tentukan kosakata berdasarkan kemunculan pertama, dimensi VSM, vektor biner setiap dokumen, dan rata-rata jumlah kata per dokumen.",
+    "explanation": "1. Tokenisasi berdasarkan spasi, tanpa stemming atau penghapusan kata. Kosakata sesuai urutan kemunculan: ikan, berenang, sehat, cepat, nelayan, menjaga.\n2. Jumlah kata unik = 6, sehingga dimensi = 6 dan ukuran matriks = 3 × 6.\nd1 = (1, 1, 0, 0, 0, 0)\nd2 = (1, 1, 1, 1, 0, 0)\nd3 = (1, 0, 0, 0, 1, 1)\n3. Panjang dokumen = 3, 4, 3; total kemunculan = 10; rata-rata = 10/3 = 3,3333 kata.\nFrekuensi tertinggi = 4, untuk kata: ikan. Bobot biner hanya menunjukkan ada atau tidaknya kata, bukan jumlah pengulangan.",
+    "source": "Tugas 3 / Sesi 7 — tokenisasi, vektor biner, dan analisis deskriptif; dokumen latihan orisinal"
+  },
+  {
+    "id": "stda4101-081",
+    "type": "essay",
+    "topic": "Diskusi — insight",
+    "question": "Kampus ingin mengetahui mengapa pendaftar menurun. Jelaskan langkah menggali insight menggunakan data promosi dan data pendaftar.",
+    "explanation": "Mulai dari pertanyaan dan definisi periode serta ukuran pendaftar. Kumpulkan anggaran, kanal, kunjungan, dan pendaftar; cek data hilang, duplikasi, serta konsistensi periode. Bandingkan tren dan rasio yang relevan, jelaskan hasil beserta keterbatasan atribusi, kemudian sampaikan rekomendasi dan pantau hasilnya. Hubungan yang terlihat belum membuktikan penyebab.",
+    "source": "Diskusi Sesi 1 dan Sesi 4 — insight dan strategi pemasaran"
+  },
+  {
+    "id": "stda4101-082",
+    "type": "essay",
+    "topic": "Diskusi — visualisasi",
+    "question": "Bagaimana memilih grafik untuk membandingkan efektivitas kanal promosi dan melihat perubahan pendaftar dari waktu ke waktu?",
+    "explanation": "Grafik batang membandingkan kategori kanal menggunakan ukuran yang sama, misalnya pendaftar per juta rupiah. Grafik garis menampilkan tren jumlah pendaftar per periode. Tuliskan satuan, periode, dan sumber; perbedaan nilai tidak otomatis menunjukkan sebab-akibat.",
+    "source": "Diskusi Sesi 4 — visualisasi strategi pemasaran"
+  },
+  {
+    "id": "stda4101-083",
+    "type": "essay",
+    "topic": "Diskusi — regresi",
+    "question": "Dapatkah regresi digunakan untuk memperkirakan luas lahan terbakar dari curah hujan dan suhu jika bentuk hubungannya belum diketahui?",
+    "explanation": "Dapat sebagai pendekatan setelah mengumpulkan dan mengeksplorasi data. Regresi linear berganda bisa menjadi model awal; model pohon dapat menangkap pola nonlinier. Pisahkan data latih dan uji, evaluasi galat pada data baru, dan nyatakan keterbatasan. Hubungan statistik tidak otomatis membuktikan sebab.",
+    "source": "Diskusi Sesi 6 — Lembar Jawaban, regresi curah hujan dan suhu"
+  }
+]
