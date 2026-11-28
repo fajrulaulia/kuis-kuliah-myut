@@ -1,0 +1,380 @@
+[
+  {
+    "id": "manajemen-layanan-teknologi-informasi-001",
+    "topic": "Nilai layanan",
+    "question": "Apa perbedaan utility dan warranty dalam nilai layanan?",
+    "options": [
+      "Utility berkaitan dengan manfaat layanan; warranty berkaitan dengan kepastian layanan tersedia sesuai kebutuhan",
+      "Utility adalah harga; warranty adalah nama penyedia",
+      "Utility adalah jumlah pegawai; warranty adalah desain logo",
+      "Utility dan warranty hanya membahas perangkat keras"
+    ],
+    "answerIndex": 0,
+    "explanation": "Utility berkaitan dengan apa yang dilakukan layanan bagi pelanggan; warranty mencakup ketersediaan, kapasitas, kontinuitas, dan keamanan.",
+    "source": "Tugas Sesi 3; Modul 2 hlm. 2.8–2.9"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-002",
+    "topic": "Strategi layanan",
+    "question": "Mengapa service strategy diperlukan organisasi?",
+    "options": [
+      "Agar layanan dibuat tanpa memahami pelanggan",
+      "Agar pengembangan layanan dan sumber daya mendukung kebutuhan serta hasil bisnis",
+      "Agar seluruh pengukuran layanan dihentikan",
+      "Agar semua perubahan dilakukan tanpa pertimbangan risiko"
+    ],
+    "answerIndex": 1,
+    "explanation": "Service strategy membantu organisasi merancang dan mengembangkan layanan sebagai kapabilitas strategis yang memberikan nilai bagi pelanggan.",
+    "source": "Diskusi Sesi 2; Modul 2 hlm. 2.6–2.10"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-003",
+    "topic": "P4",
+    "question": "Dalam P4 manajemen layanan, apa yang termasuk partners?",
+    "options": [
+      "Perangkat yang digunakan untuk mengakses layanan",
+      "Langkah prosedur yang dilakukan pengguna",
+      "Pihak eksternal yang bekerja sama mendukung penyediaan layanan",
+      "Pegawai internal yang mengelola organisasi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Partners mencakup organisasi atau pihak eksternal yang membantu layanan, misalnya penyedia infrastruktur; people, process, dan products mempunyai peran berbeda.",
+    "source": "Tugas Sesi 3, bagian B.2"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-004",
+    "topic": "Transisi layanan",
+    "question": "Mengapa transisi layanan penting ketika universitas merilis sistem baru?",
+    "options": [
+      "Untuk menghapus seluruh proses operasional",
+      "Agar sistem langsung dirilis tanpa uji",
+      "Agar pengguna tidak perlu diberi informasi",
+      "Untuk merencanakan perubahan dan mengurangi risiko gangguan saat layanan diterapkan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Transisi layanan memfasilitasi penerapan layanan baru atau perubahan secara terkendali, dengan pengelolaan risiko, pengujian, dan kesiapan operasional.",
+    "source": "Diskusi Sesi 4, transisi layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-005",
+    "topic": "Manajemen insiden",
+    "question": "Apa tujuan utama manajemen insiden?",
+    "options": [
+      "Memulihkan layanan normal secepat mungkin dan mengurangi dampak",
+      "Menemukan akar penyebab setiap gangguan sebelum pemulihan",
+      "Membuat katalog semua aset organisasi",
+      "Mengubah kontrak semua pemasok setiap hari"
+    ],
+    "answerIndex": 0,
+    "explanation": "Manajemen insiden berfokus pada pemulihan layanan; penyelidikan penyebab mendasar merupakan fokus manajemen problem.",
+    "source": "Tugas Sesi 5, soal 1"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-006",
+    "topic": "Prioritas insiden",
+    "question": "Faktor apa yang dipakai untuk menentukan prioritas insiden?",
+    "options": [
+      "Nama pelapor dan warna perangkat",
+      "Dampak dan urgensi",
+      "Jumlah pegawai yang sedang rapat",
+      "Urutan alfabet nama pengguna"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dampak menggambarkan besarnya pengaruh gangguan, sedangkan urgensi menunjukkan kebutuhan kecepatan penanganan.",
+    "source": "Tugas Sesi 5, prioritisasi insiden"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-007",
+    "topic": "Incident dan problem",
+    "question": "Jika layanan sering terputus, apa perbedaan penanganan incident dan problem?",
+    "options": [
+      "Incident selalu menunggu akar penyebab; problem hanya menutup tiket",
+      "Incident menyusun anggaran; problem mencatat daftar pengguna",
+      "Incident memulihkan layanan; problem menyelidiki penyebab atau potensi penyebab gangguan",
+      "Keduanya hanya melakukan pengadaan perangkat"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pemulihan sementara dapat mendahului penyelidikan akar penyebab yang bertujuan mengurangi kejadian berulang.",
+    "source": "Tugas Sesi 5, manajemen insiden dan problem"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-008",
+    "topic": "Problem management",
+    "question": "Contoh problem management proaktif adalah ...",
+    "options": [
+      "Memulihkan layanan tanpa pencatatan",
+      "Menyelidiki penyebab setelah insiden berulang",
+      "Menutup semua laporan tanpa analisis",
+      "Menganalisis tren kapasitas untuk mencegah gangguan sebelum terjadi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pendekatan proaktif mencari potensi masalah sebelum insiden, sedangkan reaktif menanganinya setelah kejadian.",
+    "source": "Tugas Sesi 5, soal 3"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-009",
+    "topic": "SLA",
+    "question": "Apa yang dimaksud service level agreement?",
+    "options": [
+      "Kesepakatan tingkat layanan antara penyedia dan pelanggan yang menetapkan target layanan",
+      "Daftar kata sandi seluruh administrator",
+      "Laporan pembelian seluruh perangkat universitas",
+      "Perintah teknis untuk menghapus insiden"
+    ],
+    "answerIndex": 0,
+    "explanation": "SLA menyepakati tingkat layanan yang dapat diukur, seperti target ketersediaan atau waktu respons, beserta ketentuan pengukurannya.",
+    "source": "Tugas Sesi 5, soal 2"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-010",
+    "topic": "Service desk",
+    "question": "Apa peran utama service desk?",
+    "options": [
+      "Hanya membeli perangkat baru",
+      "Menjadi titik kontak pengguna dan mengoordinasikan laporan serta permintaan layanan",
+      "Menghapus kebutuhan dokumentasi insiden",
+      "Menetapkan semua kebijakan akademik universitas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Service desk menjadi titik kontak yang mencatat dan mengoordinasikan penanganan insiden maupun permintaan layanan.",
+    "source": "Tugas Sesi 7, soal 2; Modul 5 hlm. 5.7"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-011",
+    "topic": "Katalog layanan",
+    "question": "Apa tujuan service catalogue?",
+    "options": [
+      "Menggantikan prosedur penanganan insiden",
+      "Mencatat seluruh kata sandi pengguna",
+      "Memberikan informasi tentang layanan yang tersedia dan cara mengaksesnya",
+      "Mencatat hanya perangkat yang telah rusak"
+    ],
+    "answerIndex": 2,
+    "explanation": "Katalog layanan membantu pengguna memahami layanan yang disediakan; materi juga membedakan katalog bisnis dan teknis.",
+    "source": "Tugas Sesi 7, soal 3; Modul 7 hlm. 7.13–7.14"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-012",
+    "topic": "ITIL",
+    "question": "Manakah manfaat penerapan ITIL yang sesuai materi?",
+    "options": [
+      "Menjadikan semua organisasi memiliki proses yang identik",
+      "Menjamin gangguan tidak akan pernah terjadi",
+      "Menghilangkan kebutuhan kerja sama antarunit",
+      "Menyelaraskan layanan dengan kebutuhan bisnis dan mendorong perbaikan berkelanjutan"
+    ],
+    "answerIndex": 3,
+    "explanation": "ITIL menyediakan praktik pengelolaan layanan; manfaatnya mencakup keselarasan, koordinasi, efisiensi, pengukuran, dan peningkatan layanan.",
+    "source": "Tugas Sesi 7, soal 1; Modul 8 hlm. 8.8 dan 8.21"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-013",
+    "topic": "Peningkatan berkelanjutan",
+    "question": "Apa urutan PDCA untuk meningkatkan layanan?",
+    "options": [
+      "Plan, Do, Check, Act",
+      "Plan, Check, Do, Archive",
+      "Prepare, Delete, Close, Approve",
+      "Perform, Delay, Cancel, Adjust"
+    ],
+    "answerIndex": 0,
+    "explanation": "PDCA mencakup perencanaan, pelaksanaan, pemeriksaan hasil, dan tindakan berdasarkan hasil evaluasi.",
+    "source": "Diskusi Sesi 6, peningkatan layanan berkelanjutan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-014",
+    "topic": "CSI",
+    "question": "Apa kegunaan CSI register?",
+    "options": [
+      "Menyimpan semua kredensial pengguna",
+      "Mencatat peluang peningkatan agar dapat dianalisis dan ditindaklanjuti",
+      "Menggantikan seluruh kontrak pemasok",
+      "Menutup semua peluang perbaikan"
+    ],
+    "answerIndex": 1,
+    "explanation": "CSI register membantu mengelola peluang perbaikan; analisis dan business case membantu menentukan prioritas.",
+    "source": "Diskusi Sesi 6, kematangan dan kemampuan organisasi"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-015",
+    "topic": "FitSM",
+    "question": "Kapan FitSM dapat dipertimbangkan?",
+    "options": [
+      "Ketika tidak ada kebutuhan untuk menilai layanan",
+      "Ketika organisasi ingin menghapus seluruh tanggung jawab layanan",
+      "Ketika organisasi memerlukan pendekatan pengelolaan layanan yang ringan dan fleksibel sesuai sumber dayanya",
+      "Ketika setiap organisasi wajib meninggalkan ITIL"
+    ],
+    "answerIndex": 2,
+    "explanation": "Materi membahas FitSM sebagai pendekatan yang ringan dan fleksibel; pemilihan perlu mempertimbangkan kebutuhan dan kemampuan organisasi.",
+    "source": "Diskusi Sesi 8; Modul 9 hlm. 9.39–9.43"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-016",
+    "topic": "Pelanggan layanan",
+    "question": "Dalam contoh layanan UT pada diskusi, siapakah yang termasuk pelanggan internal?",
+    "options": [
+      "Publik yang belum menggunakan layanan",
+      "Mahasiswa sebagai penerima layanan dari luar organisasi",
+      "Semua calon mahasiswa dari luar organisasi",
+      "Tutor dan tenaga administrasi yang menggunakan layanan dalam organisasi"
+    ],
+    "answerIndex": 3,
+    "explanation": "Catatan menempatkan tutor, tenaga kependidikan, dan unit kerja sebagai contoh pelanggan internal; mahasiswa dicontohkan sebagai pelanggan eksternal.",
+    "source": "Diskusi Sesi 1 — Pelanggan Internal dan Eksternal"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-017",
+    "topic": "Pengukuran proses",
+    "question": "Apa contoh measurability pada proses pembelajaran daring?",
+    "options": [
+      "Mengukur partisipasi diskusi dan ketepatan waktu umpan balik tutor",
+      "Mengganti indikator setiap hari tanpa mencatat hasil",
+      "Menilai layanan hanya berdasarkan dugaan",
+      "Menghapus data keaktifan sebelum evaluasi"
+    ],
+    "answerIndex": 0,
+    "explanation": "Measurability berarti proses dapat diukur secara relevan. Indikator dapat digunakan untuk mengevaluasi hasil dan menentukan perbaikan.",
+    "source": "Diskusi Sesi 1 — Measurability"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-018",
+    "topic": "Standar layanan",
+    "question": "Standar apa yang dibahas pada diskusi sebagai sistem manajemen layanan yang relevan untuk layanan daring UT?",
+    "options": [
+      "WPA3-Personal",
+      "ISO/IEC 20000",
+      "RSA",
+      "HTTP"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diskusi sesi 1 memilih ISO/IEC 20000 karena berkaitan dengan sistem manajemen layanan yang dapat direncanakan, dijalankan, dievaluasi, dan ditingkatkan.",
+    "source": "Diskusi Sesi 1 — Standar Manajemen Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-019",
+    "topic": "Aset layanan",
+    "question": "Apa dua komponen aset layanan dalam materi service strategy?",
+    "options": [
+      "Insiden dan masalah",
+      "Ancaman dan kerentanan",
+      "Sumber daya dan kemampuan",
+      "Server dan kabel saja"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sumber daya seperti infrastruktur dan aplikasi dipadukan dengan kemampuan seperti proses, pengetahuan, dan manajemen untuk menciptakan nilai.",
+    "source": "Diskusi Sesi 2 dan Tugas Sesi 3 — Aset Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-020",
+    "topic": "Penyedia layanan",
+    "question": "Dalam contoh pengalaman bekerja di software house, penyedia eksternal yang mendukung strategi bisnis pelanggan termasuk tipe ...",
+    "options": [
+      "Tipe protokol",
+      "Tipe I saja",
+      "Tipe sesi",
+      "Tipe III"
+    ],
+    "answerIndex": 3,
+    "explanation": "Diskusi sesi 2 menghubungkan software house dengan Tipe III, yaitu external service provider yang menyediakan kemampuan kepada pelanggan.",
+    "source": "Diskusi Sesi 2 — Service Strategy"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-021",
+    "topic": "P4",
+    "question": "Dalam contoh tutorial online, mana yang termasuk process?",
+    "options": [
+      "Rangkaian penyampaian materi, diskusi, tugas, penilaian, dan umpan balik",
+      "Server yang menjalankan aplikasi",
+      "Penyedia internet eksternal",
+      "Tutor sebagai individu"
+    ],
+    "answerIndex": 0,
+    "explanation": "Process adalah rangkaian aktivitas; server termasuk products, penyedia eksternal termasuk partners, dan tutor termasuk people.",
+    "source": "Tugas Sesi 3 — Entitas P4"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-022",
+    "topic": "Transisi layanan",
+    "question": "Apa contoh exit solution yang dibahas pada diskusi transisi layanan?",
+    "options": [
+      "Merilis fitur tanpa mempertimbangkan kegagalan",
+      "Menyiapkan retry atau cara menonaktifkan sementara fitur yang bermasalah",
+      "Mengabaikan gangguan layanan pihak ketiga",
+      "Menghapus seluruh dokumentasi perubahan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diskusi menghubungkan perencanaan retry dan kemampuan menonaktifkan fitur dengan persiapan penanganan kegagalan setelah penerapan.",
+    "source": "Diskusi Sesi 4 — Pentingnya Transisi Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-023",
+    "topic": "Manajemen insiden",
+    "question": "Mengapa insiden perlu dicatat saat pertama kali ditemukan?",
+    "options": [
+      "Agar pelanggan tidak dapat memantau gangguan",
+      "Agar semua insiden otomatis menjadi problem",
+      "Agar informasi dan penanganan dapat ditelusuri",
+      "Agar prioritas tidak perlu ditentukan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pencatatan menyimpan informasi gangguan dan mendukung kategorisasi, penanganan, komunikasi, serta penutupan insiden.",
+    "source": "Tugas Sesi 5 — Identifikasi dan Pencatatan Insiden"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-024",
+    "topic": "Peningkatan berkelanjutan",
+    "question": "Dalam CSI, apa tujuan mengevaluasi SLA, OLA, dan underpinning contract?",
+    "options": [
+      "Memastikan layanan tidak perlu diukur lagi",
+      "Menghapus kebutuhan masukan pengguna",
+      "Mengganti setiap kontrak tanpa penilaian",
+      "Menilai pencapaian layanan dan menemukan peluang peningkatan"
+    ],
+    "answerIndex": 3,
+    "explanation": "Evaluasi pencapaian kesepakatan bersama masukan pengguna membantu menyusun rencana peningkatan dan menyesuaikan layanan dengan kebutuhan bisnis.",
+    "source": "Diskusi Sesi 6 — Penyesuaian Portofolio Layanan"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-025",
+    "topic": "Peningkatan berkelanjutan",
+    "question": "Apa peran business case dalam pengelolaan peluang CSI?",
+    "options": [
+      "Membantu menilai dan menentukan prioritas peluang peningkatan",
+      "Menggantikan seluruh pemantauan layanan",
+      "Menghilangkan kebutuhan dokumentasi",
+      "Menetapkan semua insiden memiliki prioritas sama"
+    ],
+    "answerIndex": 0,
+    "explanation": "Peluang dapat dicatat dalam CSI register dan dianalisis melalui business case agar dipilih berdasarkan pertimbangan yang relevan.",
+    "source": "Diskusi Sesi 6 — Kematangan dan Kemampuan Organisasi"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-026",
+    "topic": "Katalog layanan",
+    "question": "Apa perbedaan business service catalogue dan technical service catalogue?",
+    "options": [
+      "Katalog bisnis hanya mencatat kabel; katalog teknis hanya mencatat tarif",
+      "Katalog bisnis menjelaskan layanan bagi pelanggan; katalog teknis mencakup komponen dan layanan pendukung",
+      "Katalog teknis menggantikan seluruh pencatatan layanan",
+      "Keduanya hanya berisi daftar nama petugas"
+    ],
+    "answerIndex": 1,
+    "explanation": "Katalog bisnis menekankan layanan dan proses bisnis yang didukung; katalog teknis menjelaskan komponen serta layanan pendukungnya.",
+    "source": "Tugas Sesi 7 — Service Catalogue"
+  },
+  {
+    "id": "manajemen-layanan-teknologi-informasi-027",
+    "topic": "FitSM",
+    "question": "Apa fungsi penilaian kapabilitas dan maturitas pada FitSM?",
+    "options": [
+      "Menggantikan seluruh kebutuhan pelanggan",
+      "Menjamin organisasi tidak akan mengalami insiden",
+      "Mengetahui kondisi proses dan membantu menentukan peningkatan",
+      "Menghitung nilai ujian setiap pengguna"
+    ],
+    "answerIndex": 2,
+    "explanation": "Penilaian membantu memahami kondisi proses pengelolaan layanan dan menyusun langkah peningkatan sesuai kemampuan organisasi.",
+    "source": "Diskusi Sesi 8 — FitSM-6 dan Kematangan Proses"
+  }
+]

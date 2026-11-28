@@ -1,0 +1,380 @@
+[
+  {
+    "id": "keamanan-sistem-informasi-001",
+    "topic": "CIA",
+    "question": "Data mahasiswa dibaca tanpa izin, diubah, lalu layanan dihentikan. Urutan aspek yang terdampak adalah ...",
+    "options": [
+      "Kerahasiaan, integritas, ketersediaan",
+      "Integritas, kerahasiaan, ketersediaan",
+      "Ketersediaan, integritas, kerahasiaan",
+      "Kerahasiaan, ketersediaan, integritas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kerahasiaan terganggu saat data dibaca tanpa hak; integritas saat data diubah; ketersediaan saat layanan tidak dapat digunakan.",
+    "source": "Tugas Sesi 3, soal 1; Modul 1 hlm. 1.31–1.35"
+  },
+  {
+    "id": "keamanan-sistem-informasi-002",
+    "topic": "Tanda tangan digital",
+    "question": "Dalam tanda tangan digital asimetris, pasangan tindakan yang tepat adalah ...",
+    "options": [
+      "Pengirim menandatangani dengan public key dan penerima memverifikasi dengan private key",
+      "Pengirim menandatangani dengan private key dan penerima memverifikasi dengan public key",
+      "Kedua pihak menandatangani dengan satu kata sandi bersama",
+      "Penerima memverifikasi menggunakan private key milik pengirim"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kunci privat digunakan untuk menandatangani; kunci publik yang terikat pada identitas pengirim digunakan untuk memverifikasi tanda tangan.",
+    "source": "Diskusi Sesi 2; Modul 2 hlm. 2.12–2.13"
+  },
+  {
+    "id": "keamanan-sistem-informasi-003",
+    "topic": "Hash dan PKI",
+    "question": "Apa peran hash dan PKI dalam verifikasi tanda tangan digital?",
+    "options": [
+      "Hash menerbitkan sertifikat; PKI mengubah pesan menjadi ciphertext",
+      "Hash menyembunyikan semua pesan; PKI menggantikan seluruh kata sandi",
+      "Hash membantu memeriksa integritas pesan; PKI mengelola sertifikat yang mengaitkan kunci publik dengan identitas",
+      "Hash menyimpan kunci privat; PKI menjamin pesan selalu tersedia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Penerima memverifikasi tanda tangan dan integritas pesan; sertifikat dan mekanisme PKI membantu memastikan kunci publik berkaitan dengan identitas yang diharapkan.",
+    "source": "Diskusi Sesi 2 dan Tugas Sesi 3; Modul 2 hlm. 2.8–2.13"
+  },
+  {
+    "id": "keamanan-sistem-informasi-004",
+    "topic": "Serangan kata sandi",
+    "question": "Apa perbedaan dictionary attack dan brute force attack?",
+    "options": [
+      "Keduanya hanya dapat dilakukan setelah pengguna masuk",
+      "Dictionary menyerang jaringan nirkabel; brute force menyerang sertifikat saja",
+      "Dictionary menggunakan kunci publik; brute force menggunakan kunci privat",
+      "Dictionary mencoba kata sandi dari daftar; brute force mencoba kombinasi secara sistematis"
+    ],
+    "answerIndex": 3,
+    "explanation": "Dictionary menggunakan kandidat dari daftar, sedangkan brute force mencoba kombinasi dalam ruang pencarian. Pembatasan percobaan dan MFA membantu mengurangi risiko login ilegal.",
+    "source": "Tugas Sesi 3; Modul 3 hlm. 3.21–3.22"
+  },
+  {
+    "id": "keamanan-sistem-informasi-005",
+    "topic": "Kontrol jaringan",
+    "question": "Manakah pernyataan yang tepat tentang firewall, IDS, dan IPS?",
+    "options": [
+      "Firewall menyaring lalu lintas; IDS mendeteksi dan memberi peringatan; IPS dapat memblokir ancaman",
+      "Firewall membuat sertifikat; IDS mengenkripsi data; IPS membuat cadangan",
+      "Firewall menggantikan pembaruan; IDS dan IPS hanya menyimpan kata sandi",
+      "IDS selalu memblokir otomatis sedangkan IPS hanya menampilkan laporan"
+    ],
+    "answerIndex": 0,
+    "explanation": "Firewall menyaring lalu lintas menurut aturan. IDS mendeteksi aktivitas mencurigakan, sedangkan IPS dapat mengambil tindakan pencegahan.",
+    "source": "Tugas Sesi 3; Modul 3 hlm. 3.40–3.42"
+  },
+  {
+    "id": "keamanan-sistem-informasi-006",
+    "topic": "Zero-day",
+    "question": "Ketika patch untuk kerentanan yang sedang dieksploitasi belum tersedia, tindakan sementara yang tepat adalah ...",
+    "options": [
+      "Membuka seluruh akses agar sistem mudah diamati",
+      "Batasi akses ke layanan rentan dan tingkatkan pemantauan",
+      "Menonaktifkan pencatatan insiden",
+      "Menunggu tanpa menilai dampak"
+    ],
+    "answerIndex": 1,
+    "explanation": "Kontrol sementara seperti pembatasan akses dan pemantauan dapat menurunkan risiko sambil menunggu dan menyiapkan penerapan perbaikan.",
+    "source": "Diskusi Sesi 1, tindakan menghadapi zero-day"
+  },
+  {
+    "id": "keamanan-sistem-informasi-007",
+    "topic": "OSINT",
+    "question": "Apa yang dimaksud OSINT dalam konteks pengumpulan informasi?",
+    "options": [
+      "Pengiriman pesan terenkripsi ke pegawai",
+      "Penghapusan semua informasi publik organisasi",
+      "Pengumpulan dan analisis informasi yang tersedia dari sumber terbuka",
+      "Penyimpanan kata sandi pengguna dalam browser"
+    ],
+    "answerIndex": 2,
+    "explanation": "OSINT menggunakan sumber terbuka seperti situs, mesin pencari, media sosial, dan informasi domain untuk memahami sasaran atau situasi.",
+    "source": "Tugas Sesi 5, soal 1; Modul 4"
+  },
+  {
+    "id": "keamanan-sistem-informasi-008",
+    "topic": "Rekayasa sosial",
+    "question": "Mengapa informasi pegawai yang terbuka dapat meningkatkan risiko rekayasa sosial?",
+    "options": [
+      "Informasi tersebut selalu membuktikan identitas pengirim",
+      "Informasi publik otomatis memberikan akses administrator",
+      "Nama pegawai langsung membuka seluruh basis data",
+      "Penyerang dapat menyusun pesan yang tampak meyakinkan berdasarkan jabatan dan hubungan kerja"
+    ],
+    "answerIndex": 3,
+    "explanation": "Informasi publik dapat dipakai menyusun dalih yang dipercaya korban; verifikasi melalui kanal resmi membantu mengurangi risiko.",
+    "source": "Diskusi Sesi 4, pengumpulan informasi dan rekayasa sosial"
+  },
+  {
+    "id": "keamanan-sistem-informasi-009",
+    "topic": "Cookies dan sesi",
+    "question": "Apa fungsi cookies dalam autentikasi web?",
+    "options": [
+      "Menyimpan data di sisi klien, misalnya pengenal sesi yang digunakan server untuk mengenali sesi",
+      "Menyimpan semua data server secara permanen di komputer pengguna",
+      "Mengubah HTTP menjadi basis data",
+      "Menggantikan seluruh pemeriksaan hak akses pada server"
+    ],
+    "answerIndex": 0,
+    "explanation": "HTTP bersifat stateless; cookie dapat membawa pengenal sesi, sementara server tetap memeriksa keabsahan sesi dan hak akses.",
+    "source": "Tugas Sesi 5, soal 2; Modul 4 hlm. 4.26–4.27"
+  },
+  {
+    "id": "keamanan-sistem-informasi-010",
+    "topic": "Keamanan cookies",
+    "question": "Apa manfaat atribut HttpOnly pada cookie?",
+    "options": [
+      "Mengenkripsi otomatis seluruh isi basis data",
+      "Membatasi akses cookie melalui JavaScript di browser",
+      "Menghapus kebutuhan HTTPS",
+      "Mencegah semua bentuk serangan web"
+    ],
+    "answerIndex": 1,
+    "explanation": "HttpOnly membatasi akses melalui skrip browser; atribut Secure dan pengamanan aplikasi lain tetap diperlukan.",
+    "source": "Tugas Sesi 5, jenis dan pengamanan cookies"
+  },
+  {
+    "id": "keamanan-sistem-informasi-011",
+    "topic": "SQL injection",
+    "question": "Praktik apa yang paling tepat untuk mengurangi risiko SQL injection?",
+    "options": [
+      "Tampilkan pesan galat basis data secara lengkap kepada publik",
+      "Gabungkan seluruh masukan langsung ke teks SQL",
+      "Gunakan query terparameterisasi dan batasi hak akses basis data",
+      "Terima semua masukan karena berasal dari formulir"
+    ],
+    "answerIndex": 2,
+    "explanation": "Query terparameterisasi memisahkan struktur perintah dari nilai input; pembatasan hak akses mengurangi dampak jika terjadi masalah.",
+    "source": "Tugas Sesi 5, soal 3 dan prepared statement"
+  },
+  {
+    "id": "keamanan-sistem-informasi-012",
+    "topic": "Jaringan nirkabel",
+    "question": "Apa perbedaan utama autentikasi WPA2-Personal dan WPA3-Personal?",
+    "options": [
+      "WPA3 menggunakan PSK tanpa mekanisme lain pada semua mode",
+      "WPA2 menggunakan SAE; WPA3 hanya menggunakan WEP",
+      "Keduanya tidak memiliki mekanisme autentikasi",
+      "WPA2 menggunakan PSK; WPA3 menggunakan SAE"
+    ],
+    "answerIndex": 3,
+    "explanation": "Catatan membahas PSK pada WPA2-Personal dan SAE pada WPA3-Personal; mode transisi masih perlu memperhatikan risiko kompatibilitas WPA2.",
+    "source": "Tugas Sesi 7, soal 1"
+  },
+  {
+    "id": "keamanan-sistem-informasi-013",
+    "topic": "Evil twin",
+    "question": "Apa ciri utama evil twin pada Wi-Fi publik?",
+    "options": [
+      "Access point palsu meniru jaringan yang dipercaya agar pengguna terhubung",
+      "Pengguna mengganti nama perangkat pribadinya",
+      "Server memperbarui sertifikat secara sah",
+      "Router menyimpan log aktivitas"
+    ],
+    "answerIndex": 0,
+    "explanation": "Evil twin meniru jaringan resmi. Pengguna perlu memverifikasi jaringan dan memperhatikan validasi TLS saat mengakses layanan.",
+    "source": "Tugas Sesi 7, soal 2"
+  },
+  {
+    "id": "keamanan-sistem-informasi-014",
+    "topic": "SOC",
+    "question": "Data apa yang berguna untuk dianalisis oleh security operations center?",
+    "options": [
+      "Hanya nama perangkat tanpa aktivitas",
+      "Log host dan server, trafik jaringan, log firewall, serta peringatan IDS/IPS",
+      "Hanya warna indikator perangkat jaringan",
+      "Hanya daftar pembelian perangkat kantor"
+    ],
+    "answerIndex": 1,
+    "explanation": "SOC menggabungkan berbagai log dan peringatan untuk mengenali pola, menyelidiki anomali, dan mendukung penanganan insiden.",
+    "source": "Tugas Sesi 7, soal 3"
+  },
+  {
+    "id": "keamanan-sistem-informasi-015",
+    "topic": "Respons insiden",
+    "question": "Apa tujuan tahap containment dalam incident response?",
+    "options": [
+      "Menutup laporan sebelum layanan pulih",
+      "Menghapus seluruh bukti sebelum analisis",
+      "Membatasi penyebaran dan dampak insiden",
+      "Menganggap insiden selesai tanpa pemeriksaan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Containment membatasi dampak, misalnya mengisolasi sistem terdampak; tindakan disesuaikan dengan kebutuhan operasional dan pelestarian bukti.",
+    "source": "Diskusi Sesi 8, tahapan incident response"
+  },
+  {
+    "id": "keamanan-sistem-informasi-016",
+    "topic": "Tanggung jawab keamanan",
+    "question": "Siapa yang bertanggung jawab terhadap keamanan informasi dalam organisasi?",
+    "options": [
+      "Hanya pemasok perangkat keras",
+      "Hanya administrator jaringan",
+      "Hanya pelanggan layanan",
+      "Manajemen, pengelola TI, pengembang, dan pengguna sesuai perannya"
+    ],
+    "answerIndex": 3,
+    "explanation": "Manajemen menetapkan kebijakan; pengelola dan pengembang menerapkan kontrol; pengguna menjaga akses serta melaporkan masalah.",
+    "source": "Diskusi Sesi 1 — Penanggung Jawab Keamanan Sistem Informasi"
+  },
+  {
+    "id": "keamanan-sistem-informasi-017",
+    "topic": "Kriptografi",
+    "question": "Apa perbedaan dasar kriptografi simetris dan asimetris?",
+    "options": [
+      "Simetris memakai kunci bersama; asimetris memakai pasangan kunci publik dan privat",
+      "Simetris tidak memakai kunci; asimetris hanya memakai kata sandi",
+      "Simetris hanya untuk tanda tangan; asimetris hanya untuk cadangan",
+      "Keduanya selalu memakai satu kunci publik"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kriptografi simetris menggunakan kunci bersama sedangkan asimetris menggunakan pasangan kunci publik dan privat; masing-masing memiliki kebutuhan pengelolaan kunci.",
+    "source": "Diskusi Sesi 2 — Klasifikasi Kriptografi"
+  },
+  {
+    "id": "keamanan-sistem-informasi-018",
+    "topic": "Tanda tangan digital",
+    "question": "Apa risiko jika private key penandatangan jatuh ke pihak lain?",
+    "options": [
+      "Semua data otomatis menjadi publik tanpa tindakan lain",
+      "Pihak tersebut dapat membuat tanda tangan yang tampak berasal dari pemilik kunci",
+      "Public key tidak bisa lagi dipakai untuk membaca situs",
+      "Sertifikat langsung diperbarui secara otomatis"
+    ],
+    "answerIndex": 1,
+    "explanation": "Private key harus dirahasiakan karena dapat dipakai untuk menandatangani. Kunci yang bocor perlu ditangani dan sertifikat terkait dicabut sesuai prosedur.",
+    "source": "Diskusi Sesi 2 — Potensi Kerentanan; Tugas Sesi 3"
+  },
+  {
+    "id": "keamanan-sistem-informasi-019",
+    "topic": "Hash",
+    "question": "Apa yang dihasilkan fungsi hash kriptografis dari masukan?",
+    "options": [
+      "Sertifikat identitas pengguna secara otomatis",
+      "Salinan pesan yang selalu bisa dipulihkan",
+      "Nilai digest berukuran tetap sesuai algoritma",
+      "Kunci privat pemilik pesan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Fungsi hash menghasilkan digest berukuran tetap dari masukan yang panjangnya dapat berbeda; hash bukan enkripsi yang dirancang untuk dibalikkan.",
+    "source": "Diskusi Sesi 2 — Peran Cryptographic Hash Function"
+  },
+  {
+    "id": "keamanan-sistem-informasi-020",
+    "topic": "HTTP dan sesi",
+    "question": "Apa risiko ketika session ID pengguna dicuri?",
+    "options": [
+      "Koneksi internet pengguna selalu terputus permanen",
+      "Server otomatis mengetahui identitas pencuri",
+      "Semua sertifikat digital menjadi tidak berlaku",
+      "Pihak lain dapat mencoba menggunakan sesi pengguna tersebut"
+    ],
+    "answerIndex": 3,
+    "explanation": "Session ID menghubungkan permintaan dengan sesi. Karena itu pengelola harus melindunginya dan mengakhiri sesi yang diduga disalahgunakan.",
+    "source": "Diskusi Sesi 4 — Cookies dan Session"
+  },
+  {
+    "id": "keamanan-sistem-informasi-021",
+    "topic": "Rekayasa sosial",
+    "question": "Pelaku mengaku sebagai HRD dan mengarahkan pelamar ke situs rekrutmen palsu. Langkah pengguna yang paling tepat adalah ...",
+    "options": [
+      "Memeriksa domain dan mengonfirmasi melalui kanal resmi perusahaan",
+      "Mengirim seluruh data pribadi agar proses cepat",
+      "Mempercayai pesan karena mencantumkan nama perusahaan",
+      "Menggunakan kembali kata sandi utama pada situs tersebut"
+    ],
+    "answerIndex": 0,
+    "explanation": "Catatan sesi 4 memakai skenario lowongan kerja palsu: informasi publik dapat membantu penyamaran, sehingga identitas dan situs perlu diverifikasi.",
+    "source": "Diskusi Sesi 4 — Jejak Digital Website"
+  },
+  {
+    "id": "keamanan-sistem-informasi-022",
+    "topic": "Cookies",
+    "question": "Apa fungsi atribut Secure pada cookie?",
+    "options": [
+      "Mencegah semua akses JavaScript ke seluruh halaman",
+      "Membatasi pengiriman cookie melalui koneksi aman HTTPS",
+      "Membuat cookie tidak pernah kedaluwarsa",
+      "Menggantikan autentikasi pengguna"
+    ],
+    "answerIndex": 1,
+    "explanation": "Atribut Secure membatasi pengiriman cookie melalui koneksi aman; HttpOnly membantu membatasi akses cookie melalui skrip.",
+    "source": "Tugas Sesi 5 — Jenis dan Pengamanan Cookies"
+  },
+  {
+    "id": "keamanan-sistem-informasi-023",
+    "topic": "Jaringan nirkabel",
+    "question": "Serangan deauthentication terutama mengganggu aspek keamanan apa?",
+    "options": [
+      "Kepemilikan sertifikat digital",
+      "Kerahasiaan seluruh cadangan secara otomatis",
+      "Ketersediaan koneksi pengguna",
+      "Keaslian dokumen tercetak"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pemalsuan pesan deauthentication dapat memutus hubungan perangkat dan access point, sehingga mengganggu ketersediaan jaringan.",
+    "source": "Diskusi Sesi 6 — Deauthentication Attack"
+  },
+  {
+    "id": "keamanan-sistem-informasi-024",
+    "topic": "Jaringan nirkabel",
+    "question": "Apa kegunaan Protected Management Frames pada jaringan Wi-Fi?",
+    "options": [
+      "Mencegah seluruh jenis gangguan sinyal radio",
+      "Menyediakan listrik cadangan untuk access point",
+      "Mengganti kewajiban autentikasi pengguna",
+      "Melindungi sejumlah frame manajemen dari pemalsuan bila didukung dan digunakan"
+    ],
+    "answerIndex": 3,
+    "explanation": "PMF membantu melindungi frame manajemen tertentu termasuk deauthentication, dengan dukungan dan konfigurasi perangkat yang sesuai.",
+    "source": "Diskusi Sesi 6 — Strategi Pertahanan"
+  },
+  {
+    "id": "keamanan-sistem-informasi-025",
+    "topic": "Keamanan nirkabel",
+    "question": "Mengapa WEP tidak disarankan untuk melindungi jaringan modern?",
+    "options": [
+      "WEP memiliki kelemahan keamanan dan merupakan teknologi lama",
+      "WEP mewajibkan penggunaan SAE",
+      "WEP hanya bekerja pada koneksi kabel",
+      "WEP adalah standar untuk sertifikat PKI"
+    ],
+    "answerIndex": 0,
+    "explanation": "Materi menjelaskan WEP sebagai mekanisme lama dengan kelemahan keamanan; pilih konfigurasi yang lebih kuat sesuai dukungan perangkat.",
+    "source": "Diskusi Sesi 6 — Tipe Enkripsi Jaringan Nirkabel"
+  },
+  {
+    "id": "keamanan-sistem-informasi-026",
+    "topic": "Respons insiden",
+    "question": "Apa yang dilakukan pada tahap preparation dalam incident response?",
+    "options": [
+      "Memulihkan sistem sebelum insiden diidentifikasi",
+      "Menyiapkan kebijakan, prosedur, dan pelatihan tim",
+      "Menghapus seluruh log untuk menghemat ruang",
+      "Menutup laporan tanpa evaluasi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Persiapan meliputi kebijakan, prosedur, serta peningkatan kemampuan tim untuk menangani insiden.",
+    "source": "Diskusi Sesi 8 — Preparation"
+  },
+  {
+    "id": "keamanan-sistem-informasi-027",
+    "topic": "Respons insiden",
+    "question": "Apa tujuan lessons learned setelah insiden?",
+    "options": [
+      "Menghapus semua temuan tanpa laporan",
+      "Menonaktifkan seluruh pemantauan permanen",
+      "Mendokumentasikan kejadian dan memperbaiki penanganan berikutnya",
+      "Mengganti definisi insiden untuk menutupi kesalahan"
+    ],
+    "answerIndex": 2,
+    "explanation": "Kegiatan pascainsiden mendokumentasikan penanganan dan menghasilkan rekomendasi untuk mencegah pengulangan dan memperbaiki respons.",
+    "source": "Diskusi Sesi 8 — Lessons Learned"
+  }
+]
