@@ -149,21 +149,21 @@
   {
     "id": "stda4101-022",
     "type": "essay",
-    "question": "Kapan uji t satu sampel digunakan dalam soal tersebut?",
+    "question": "Kapan uji t satu sampel digunakan untuk menguji rata-rata anggaran terhadap 100 juta rupiah?",
     "explanation": "Gunakan uji t satu sampel untuk menguji rata-rata satu populasi terhadap nilai acuan ketika simpangan baku populasi tidak diketahui dan diperkirakan dari sampel. Perhatikan independensi pengamatan, cara sampling, dan kecukupan asumsi distribusi; n = 100 tidak dengan sendirinya memperbaiki sampel yang bias.",
     "source": "Tugas 5 dan lembar jawaban."
   },
   {
     "id": "stda4101-023",
     "type": "essay",
-    "question": "Hitung statistik uji t dari catatan tugas Anda.",
+    "question": "Anggaran pemasaran memiliki n = 100, rata-rata 127,16 juta, dan simpangan baku sampel 41,8469 juta. Hitung statistik uji t untuk rata-rata acuan 100 juta.",
     "explanation": "Diketahui n = 100, rata-rata sampel x̄ = 127,16, s = 41,8469, dan μ₀ = 100 juta. Rumusnya:\n\nt = (x̄ − μ₀) / (s / √n)\n  = (127,16 − 100) / (41,8469 / √100)\n  = 27,16 / 4,18469\n  ≈ 6,4903\n\nAngka 4,18469 merupakan standard error, bukan simpangan baku sampel.",
     "source": "Tugas 5, soal 2."
   },
   {
     "id": "stda4101-024",
     "type": "essay",
-    "question": "Tentukan keputusan pada α = 5% berdasarkan nilai kritis.",
+    "question": "Pada uji satu sisi kanan dengan n = 100, t hitung = 6,4903 dan t kritis = 1,6604. Tentukan keputusan pada α = 5% dan jelaskan kesimpulannya.",
     "explanation": "Derajat kebebasan df = n − 1 = 99. Untuk uji sisi kanan pada α = 0,05, catatan memperoleh t kritis ≈ 1,6604. Aturan: tolak H₀ bila t > 1,6604. Karena 6,4903 > 1,6604, tolak H₀. Artinya, pada asumsi uji dan desain sampel yang layak, terdapat bukti statistik bahwa rata-rata populasi lebih dari 100 juta.",
     "source": "Tugas 5, soal 3–4."
   },
@@ -275,7 +275,7 @@
   {
     "id": "stda4101-040",
     "type": "essay",
-    "question": "Susun vektor biner dari tiga dokumen pada tugas Anda.",
+    "question": "Tiga dokumen berisi: d1 = sejumlah besar penduduk bekerja sebagai nelayan; d2 = pemerintah mendata jumlah penduduk untuk program bantuan sosial; d3 = peningkatan jumlah penduduk di kota besar kerawanan sosial. Susun vektor biner tanpa stemming atau penghapusan stopword.",
     "explanation": "Gunakan urutan kosakata: sejumlah, besar, penduduk, bekerja, sebagai, nelayan, pemerintah, mendata, jumlah, untuk, program, bantuan, sosial, peningkatan, di, kota, kerawanan. Beri nilai 1 jika kata muncul dan 0 jika tidak:\n\nd1 = (1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0)\nd2 = (0,0,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0)\nd3 = (0,1,1,0,0,0,0,0,1,0,0,0,1,1,1,1,1)\n\nMatriks dokumen-kata berukuran 3 × 17. Urutan kosakata boleh berbeda bila konsisten untuk semua dokumen.",
     "source": "Tugas 7, soal 2."
   },
@@ -289,7 +289,7 @@
   {
     "id": "stda4101-042",
     "type": "essay",
-    "question": "Hitung rata-rata panjang dokumen dan persentase kata unik pada tugas teks.",
+    "question": "Tiga dokumen masing-masing berisi 6, 8, dan 8 kata. Gabungannya memiliki 17 kata unik. Hitung rata-rata panjang dokumen dan persentase kata unik.",
     "explanation": "Panjang dokumen adalah 6, 8, dan 8 kata. Rata-rata = (6 + 8 + 8)/3 = 22/3 ≈ 7,33 kata; median = 8. Perbandingan kosakata unik terhadap seluruh kemunculan = (17/22) × 100% ≈ 77,27%. Hasil mengikuti tokenisasi dalam tugas dan bukan persentase dokumen unik.",
     "source": "Tugas 7, analisis deskriptif."
   },
