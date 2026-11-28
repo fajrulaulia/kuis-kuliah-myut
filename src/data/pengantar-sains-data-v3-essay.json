@@ -1,0 +1,34 @@
+[
+  {
+    "id": "stda-v3-001",
+    "type": "essay",
+    "topic": "Statistik deskriptif",
+    "question": "Jumlah pengunjung perpustakaan selama 10 hari adalah: 45, 52, 48, 55, 50, 47, 53, 49, 51, dan 50 orang. Hitung mean, median, modus, range, dan standar deviasi. Tunjukkan langkahnya; hitung standar deviasi untuk populasi dan sampel.",
+    "explanation": "1. Jumlah data n = 10 dan jumlah seluruh pengunjung = 500. Mean = 500 ÷ 10 = 50 orang.\n\n2. Urutkan data: 45, 47, 48, 49, 50, 50, 51, 52, 53, 55. Karena jumlah data genap, median = (data ke-5 + data ke-6) ÷ 2 = (50 + 50) ÷ 2 = 50 orang.\n\n3. Modus = 50 orang karena muncul dua kali; nilai lainnya masing-masing satu kali.\n\n4. Range = maksimum − minimum = 55 − 45 = 10 orang.\n\n5. Jumlah kuadrat selisih dari mean: (45−50)² + (52−50)² + (48−50)² + (55−50)² + (50−50)² + (47−50)² + (53−50)² + (49−50)² + (51−50)² + (50−50)² = 25 + 4 + 4 + 25 + 0 + 9 + 9 + 1 + 1 + 0 = 78.\n\nJika 10 hari ini diperlakukan sebagai populasi: varians = 78/10 = 7,8; standar deviasi = √7,8 ≈ 2,79 orang. Jika diperlakukan sebagai sampel: varians sampel = 78/(10−1) = 8,67; standar deviasi sampel = √8,67 ≈ 2,94 orang. Pilih pembagi sesuai konteks atau petunjuk soal.",
+    "source": "Gambar yang diberikan pengguna, halaman 1/8; catatan Pengantar Sains Data Tugas 1 / Sesi 3."
+  },
+  {
+    "id": "stda-v3-002",
+    "type": "essay",
+    "topic": "Diagram lingkaran",
+    "question": "Jumlah peminjaman buku per kategori: Fiksi 45, Sains dan Teknologi 30, Sejarah 20, Bahasa 25, Bisnis dan Ekonomi 40. Hitung persentase dan sudut tiap sektor diagram lingkaran. Kategori mana yang paling kecil, dan apakah visualisasi ini univariat, bivariat, atau multivariat?",
+    "explanation": "Total = 45 + 30 + 20 + 25 + 40 = 160 peminjaman. Untuk setiap kategori: persentase = jumlah ÷ 160 × 100%; sudut = jumlah ÷ 160 × 360°.\n\nFiksi: 45/160 × 100% = 28,125%; sudut 101,25°.\nSains dan Teknologi: 30/160 × 100% = 18,75%; sudut 67,5°.\nSejarah: 20/160 × 100% = 12,5%; sudut 45°.\nBahasa: 25/160 × 100% = 15,625%; sudut 56,25°.\nBisnis dan Ekonomi: 40/160 × 100% = 25%; sudut 90°.\n\nJumlah persentase = 100% dan sudut = 360°. Kategori terkecil adalah Sejarah: 20 peminjaman atau 12,5%. Visualisasi ini merangkum satu variabel kategorik, yaitu kategori buku, dengan frekuensi setiap kategori sehingga termasuk univariat. Buat lingkaran dan ukur sudut dari titik pusat secara berurutan.",
+    "source": "Gambar yang diberikan pengguna, halaman 1–2/8; Diskusi Sesi 4 tentang visualisasi."
+  },
+  {
+    "id": "stda-v3-003",
+    "type": "essay",
+    "topic": "Masalah asosiatif",
+    "question": "Universitas ingin meneliti faktor yang berhubungan dengan IPK. Data yang tersedia mencakup IPK, SKS lulus, jumlah mata kuliah mengulang, jam belajar, persentase kehadiran, partisipasi organisasi, usia, jenis kelamin, asal daerah, dan status bekerja. (a) Buat satu rumusan masalah asosiatif dan tentukan variabel independen serta dependen. (b) Ubah pertanyaan “Bagaimana distribusi IPK mahasiswa di universitas?” menjadi asosiatif. (c) Berikan dua contoh hubungan dan metode statistik yang sesuai.",
+    "explanation": "(a) Contoh rumusan: “Apakah jumlah jam belajar per minggu berhubungan dengan IPK mahasiswa?” Variabel independen/prediktor: jam belajar per minggu; variabel dependen/respons: IPK. Istilah prediktor dan respons menunjukkan peran dalam model, bukan bukti bahwa jam belajar menyebabkan perubahan IPK.\n\n(b) Contoh perbaikan: “Apakah persentase kehadiran kuliah berhubungan dengan IPK mahasiswa?” Pertanyaan awal bersifat deskriptif karena hanya meminta distribusi satu variabel; perbaikannya menanyakan hubungan dua variabel.\n\n(c) Contoh 1: jam belajar dan IPK — korelasi Pearson bila hubungan linear dan asumsi sesuai; Spearman dapat dipertimbangkan untuk hubungan monoton atau kondisi yang sesuai. Contoh 2: status bekerja dan IPK — bandingkan distribusi atau rata-rata IPK antar kelompok, misalnya uji t dua sampel independen jika asumsi layak, atau alternatif nonparametrik yang sesuai. Periksa tipe variabel, pencilan, rancangan sampel, dan asumsi sebelum memilih metode.",
+    "source": "Gambar yang diberikan pengguna, halaman 2–3/8; Diskusi Sesi 4 dan 6."
+  },
+  {
+    "id": "stda-v3-004",
+    "type": "essay",
+    "topic": "Regresi linear sederhana",
+    "question": "Sebuah toko mengamati jumlah pengunjung X dan penjualan Y (juta rupiah) selama 5 hari: (10,2), (20,4), (30,5), (40,8), dan (50,10). (a) Jelaskan regresi linear sederhana dan gambarkan scatter plot. (b) Jelaskan arah hubungan dan interpretasi kemiringan. (c) Gunakan model Ŷ = 0,2X − 0,2 untuk memperkirakan penjualan saat X = 35; jelaskan koefisien dan satu keterbatasan.",
+    "explanation": "(a) Regresi linear sederhana memodelkan hubungan antara satu prediktor X dan satu respons numerik Y melalui garis Ŷ = a + bX. Pada scatter plot, letakkan pengunjung pada sumbu X dan penjualan juta rupiah pada sumbu Y; plot titik (10,2), (20,4), (30,5), (40,8), (50,10).\n\n(b) Titik menunjukkan kecenderungan naik yang cukup mendekati garis lurus, sehingga model linear masuk akal sebagai pendekatan awal. Kemiringan positif berarti prediksi penjualan meningkat ketika jumlah pengunjung naik. Kelayakan model tetap perlu dilihat melalui residu, jumlah data, dan konteks; hubungan ini sendiri tidak membuktikan sebab-akibat.\n\n(c) Substitusi X = 35: Ŷ = 0,2(35) − 0,2 = 7 − 0,2 = 6,8 juta rupiah. Koefisien 0,2 berarti setiap tambahan satu pengunjung berkaitan dengan kenaikan prediksi sekitar 0,2 juta rupiah dalam model. Intersep −0,2 adalah prediksi pada X = 0 dan tidak harus bermakna secara praktis di luar rentang pengamatan. Keterbatasannya: hanya lima hari diamati dan faktor lain seperti harga atau promosi belum dimasukkan.",
+    "source": "Gambar yang diberikan pengguna, halaman 3–4/8; Diskusi Sesi 6 tentang regresi."
+  }
+]
