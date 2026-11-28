@@ -20,7 +20,7 @@
     "type": "essay",
     "topic": "Tugas 1 — pemusatan dan sebaran",
     "question": "Anggaran pemasaran (juta rupiah) untuk 5 institusi adalah 40, 45, 50, 55, 60. Hitung mean, median, modus, dan range; tuliskan langkahnya.",
-    "explanation": "Urutkan data: 40, 45, 50, 55, 60.\nMean = jumlah data ÷ n = 250 ÷ 5 = 50 juta.\nMedian = 50 juta; diambil dari nilai tengah.\nModus = 40, 45, 50, 55, 60 juta, yaitu nilai yang paling sering muncul.\nRange = 60 − 40 = 20 juta.",
+    "explanation": "Urutkan data: 40, 45, 50, 55, 60.\nMean = jumlah data ÷ n = 250 ÷ 5 = 50 juta.\nMedian = 50 juta; diambil dari nilai tengah.\nTidak ada modus: setiap nilai muncul satu kali.\nRange = 60 − 40 = 20 juta.",
     "source": "Tugas 1 / Sesi 3 — ukuran pemusatan dan penyebaran; data latihan orisinal"
   },
   {
