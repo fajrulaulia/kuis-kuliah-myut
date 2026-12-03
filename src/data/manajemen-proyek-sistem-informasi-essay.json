@@ -1,0 +1,170 @@
+[
+  {
+    "id": "stsi4406-essay-001",
+    "type": "essay",
+    "topic": "Identitas proyek",
+    "question": "UT merencanakan Super Apps yang mengintegrasikan HRIS dengan e-Expenditure. Buat identitas proyek yang meliputi nama proyek, nama aplikasi, lokasi, dan tujuan.",
+    "explanation": "Contoh jawaban: Nama proyek: Pengembangan Sistem Informasi Terintegrasi Universitas Terbuka. Nama aplikasi: UT Super Apps. Lokasi: Universitas Terbuka, Tangerang Selatan. Tujuan: mengintegrasikan data kepegawaian dan pengeluaran, mengurangi duplikasi data, serta mempercepat proses otorisasi dan pelaporan.\n\nNama proyek menjelaskan pekerjaan; nama aplikasi menjelaskan produk. Nama aplikasi dan cakupan adalah asumsi latihan.",
+    "source": "Pola perencanaan UAS-THE 2022.2 dan screenshot STSI4406 yang dibahas sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-002",
+    "type": "essay",
+    "topic": "Skala proyek",
+    "question": "Dalam studi kasus integrasi HRIS dan e-Expenditure di universitas, pilih skala sedang atau besar. Jelaskan minimal tiga alasan dan kondisi yang dapat mengubah pilihan Anda.",
+    "explanation": "Contoh: skala besar, dengan asumsi sistem melayani banyak pengguna dan unit kerja. Alasannya: integrasi data antarsistem, kebutuhan keamanan dan otorisasi, koordinasi lintas unit, serta kompleksitas migrasi dan pengujian.\n\nJika implementasi hanya untuk satu unit, jumlah pengguna sedikit, dan integrasi terbatas, skala sedang juga dapat dipertahankan. Skala ditentukan oleh ruang lingkup, kompleksitas, sumber daya, risiko, biaya dan durasi; tidak ada ambang universal.",
+    "source": "Pola soal perencanaan UAS yang dibahas sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-003",
+    "type": "essay",
+    "topic": "Struktur organisasi",
+    "question": "Jelaskan perbedaan Functional, Projectized, dan Matrix Organization. Untuk integrasi HRIS dan keuangan yang memanfaatkan tenaga ahli lintas unit, pilih struktur dan jelaskan alasannya.",
+    "explanation": "Functional: personel dikelompokkan berdasarkan divisi; manajer fungsional dominan. Kelebihan: spesialisasi; kelemahan: koordinasi lintas unit. Projectized: tim khusus proyek dengan wewenang PM tinggi; fokus kuat, tetapi berpotensi menduplikasi sumber daya. Matrix: gabungan fungsi dan proyek, dengan pembagian wewenang; sumber daya dapat dibagi tetapi konflik prioritas mungkin terjadi.\n\nWeak Matrix: manajer fungsional lebih dominan. Balanced Matrix: wewenang relatif seimbang. Strong Matrix: PM lebih dominan.\n\nPilih Strong Matrix karena proyek memerlukan dukungan SDM, keuangan, dan TI sekaligus koordinasi jadwal serta anggaran yang kuat. Tetapkan tanggung jawab dan mekanisme eskalasi agar tidak terjadi konflik wewenang.",
+    "source": "Pembahasan Sesi 2 dan pola soal UAS sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-004",
+    "type": "essay",
+    "topic": "Prioritas modul",
+    "question": "HRIS wajib dikembangkan bersama salah satu modul lain: e-Budgeting, e-Expenditure, atau persuratan. Pilih modul kedua dan jelaskan urutan pengerjaannya berdasarkan ketergantungan data.",
+    "explanation": "Contoh: pilih e-Expenditure karena data pegawai, jabatan dan unit kerja dari HRIS dapat digunakan untuk otorisasi pengeluaran. Urutan: analisis kebutuhan kedua modul; fondasi autentikasi, data dan kontrak API; pengembangan HRIS; pengembangan e-Expenditure; integrasi; pengujian dan penerapan.\n\nSebagian pekerjaan dapat paralel setelah kontrak antarmuka disepakati. Prioritas harus didasarkan pada kebutuhan bisnis, ketergantungan, sumber daya dan risiko, bukan semata-mata urutan daftar modul.",
+    "source": "Adaptasi studi kasus Super Apps pada pembahasan UAS-THE 2022.2. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-005",
+    "type": "essay",
+    "topic": "Metodologi pengembangan",
+    "question": "Bandingkan Waterfall, Agile, Spiral dan RAD. Pilih metodologi untuk proyek yang spesifikasinya stabil serta memiliki tim Projectized. Jelaskan tahapan dan apakah Projectized wajib menggunakan Waterfall.",
+    "explanation": "Waterfall: berurutan, cocok untuk kebutuhan relatif stabil. Agile: iteratif, inkremental dan adaptif, menggunakan umpan balik serta prioritas bisnis. Spiral: iteratif dan berorientasi analisis risiko. RAD: pengembangan cepat dengan prototipe dan keterlibatan pengguna.\n\nPilih Waterfall karena spesifikasi stabil: (1) requirement analysis, (2) design, (3) implementation, (4) testing, (5) operation dan maintenance. Projectized membantu koordinasi karena tim khusus dan PM memiliki wewenang kuat, tetapi bukan alasan tunggal memilih metode.\n\nProjectized juga dapat menggunakan Agile. Struktur organisasi mengatur wewenang dan personel; metodologi mengatur proses pengembangan. Bila kebutuhan berubah cepat, Agile lebih layak dipertimbangkan.",
+    "source": "Pembahasan Sesi 1, Tugas 1, dan diskusi Waterfall/Agile sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-006",
+    "type": "essay",
+    "topic": "Tim proyek",
+    "question": "Susun tim untuk proyek integrasi HRIS dan e-Expenditure berbasis web, jelaskan peran masing-masing, serta bedakan Project Office dan Functional Personnel.",
+    "explanation": "Contoh 10 personel: 1 PM (scope, jadwal, biaya, risiko dan koordinasi), 1 Business Analyst (kebutuhan bisnis), 1 System Analyst (arsitektur), 1 UI/UX Designer (antarmuka), 2 Backend Engineer (API, database dan logika bisnis), 2 Frontend Engineer (antarmuka web), 1 QA Engineer (pengujian), 1 DevOps Engineer (infrastruktur dan deployment).\n\nProject Office merupakan tim inti pengelolaan proyek, misalnya PM, Project Controller dan Project Accountant. Functional Personnel menyediakan keahlian pelaksanaan, misalnya analyst, programmer dan tester. Peran PM juga meliputi integrator, communicator, decision maker, motivator, entrepreneur dan change agent.\n\nSusunan personel adalah asumsi latihan; fungsi pengendalian dan akuntansi tetap harus ditetapkan meskipun tidak dijadikan jabatan khusus.",
+    "source": "Pembahasan Sesi 2 dan Tugas 3. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-007",
+    "type": "essay",
+    "topic": "Gaji personel",
+    "question": "Dua Backend Engineer bekerja empat bulan dengan gaji Rp9,5 juta per orang per bulan. Seorang PM bekerja enam bulan dengan gaji Rp15 juta per bulan. Hitung biaya dan jelaskan dasar penentuan gaji.",
+    "explanation": "Rumus biaya personel C = U × J × D, dengan U upah bulanan, J jumlah personel dan D durasi bulan.\n\nBackend Engineer = 9,5 × 2 × 4 = Rp76 juta. PM = 15 × 1 × 6 = Rp90 juta. Total = Rp166 juta.\n\nGaji ditetapkan berdasarkan kompetensi, pengalaman, tanggung jawab, kompleksitas, survei gaji dan standar upah yang berlaku. Durasi kontrak disesuaikan dengan kebutuhan jadwal. Angka pada soal hanya asumsi latihan, bukan tarif pasar yang diverifikasi.",
+    "source": "Adaptasi konsep Tugas 3 / Sesi 7. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-008",
+    "type": "essay",
+    "topic": "Manajemen ruang lingkup",
+    "question": "Jelaskan Project Scope Management, buat contoh in scope dan out of scope proyek HRIS dan e-Expenditure, serta jelaskan penanganan permintaan penambahan e-Budgeting.",
+    "explanation": "Scope management memastikan pekerjaan yang diperlukan tercakup dan perubahan terkendali. Kerangka pengayaan: Plan Scope Management, Collect Requirements, Define Scope, Create WBS, Validate Scope, Control Scope.\n\nIn scope: HRIS, e-Expenditure, autentikasi, API integrasi, testing dan deployment. Out of scope: e-Budgeting, persuratan dan aplikasi mobile native.\n\nJika diminta e-Budgeting, catat Change Request, analisis dampak jadwal, biaya, sumber daya, risiko dan kualitas; ajukan persetujuan; perbarui baseline jika disetujui; komunikasikan perubahan. Jangan langsung menambah fitur tanpa persetujuan karena dapat menyebabkan scope creep.",
+    "source": "Pola perencanaan UAS dan pembahasan WBS Sesi 8; enam proses merupakan pengayaan. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-009",
+    "type": "essay",
+    "topic": "Manajemen waktu",
+    "question": "Buat daftar kegiatan pengembangan POS dari analisis hingga deployment, lengkap dengan durasi dan predecessor. Jelaskan alasan dua aktivitas dapat paralel.",
+    "explanation": "Contoh (durasi hari; predecessor): A analisis 2 (—); B desain 3 (A); C backend 6 (B); D frontend 4 (B); E integrasi 3 (C,D); F testing 2 (E); G UAT/pelatihan 2 (F); H deployment 1 (G).\n\nC dan D dapat paralel jika desain dan kontrak API sudah disepakati, serta personel tersedia. E menunggu keduanya. Predecessor adalah pendahulu; successor adalah penerus; duration adalah lama aktivitas; milestone merupakan titik pencapaian penting. Durasi adalah asumsi latihan dan seluruh hubungan FS tanpa lag.",
+    "source": "Adaptasi soal POS pada screenshot STSI4406 dan pembahasan Sesi 4–5. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-010",
+    "type": "essay",
+    "topic": "PDM dan ketergantungan",
+    "question": "Diberikan A analisis (2 hari), B desain (3 hari, setelah A), C backend (6 hari, setelah B), D frontend (4 hari, setelah B), E integrasi (3 hari, setelah C dan D). Gambarkan PDM dan jelaskan FS, SS, FF, SF, lead dan lag.",
+    "explanation": "Diagram AON/PDM dalam notasi teks:\nStart → A(2) → B(3)\nB → C(6) → E(3) → Finish\nB → D(4) → E(3)\nC dan D sama-sama menjadi predecessor E. Semua panah pada contoh adalah FS tanpa lag.\n\nFS: penerus tidak dapat mulai sebelum pendahulu selesai. SS: penerus tidak dapat mulai sebelum pendahulu mulai. FF: penerus tidak dapat selesai sebelum pendahulu selesai. SF: penerus tidak dapat selesai sebelum pendahulu mulai. Lead memberi percepatan, misalnya FS−2 hari; lag memberi jeda, misalnya FS+2 hari.\n\nPada AON aktivitas berada di node; pada AOA aktivitas berada di panah dan node menyatakan event.",
+    "source": "Adaptasi screenshot soal POS dan pembahasan Sesi 4. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-011",
+    "type": "essay",
+    "topic": "PERT",
+    "question": "Aktivitas pengembangan modul memiliki waktu optimistis 3 pekan, paling mungkin 5 pekan dan pesimistis 13 pekan. Hitung expected time, standar deviasi dan varians serta jelaskan maknanya.",
+    "explanation": "Te = (a + 4m + b)/6 = (3 + 4×5 + 13)/6 = 36/6 = 6 pekan.\n\nStandar deviasi σ = (b−a)/6 = 10/6 = 1,67 pekan (dibulatkan). Varians = ((b−a)/6)² = 100/36 ≈ 2,78 pekan².\n\nExpected time lebih tinggi daripada most likely karena estimasi pesimistis lebih jauh dari m daripada estimasi optimistis. PERT memodelkan ketidakpastian durasi; expected time bukan jaminan tanggal selesai.",
+    "source": "Pembahasan PERT Sesi 4; contoh angka latihan. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-012",
+    "type": "essay",
+    "topic": "CPM – ES, EF, LS, LF",
+    "question": "Hitung ES, EF, LS, LF, Total Float, jalur kritis dan durasi proyek. Data (aktivitas, durasi pekan, predecessor): A,3,—; B,7,A; C,3,—; D,6,A; E,8,D; F,2,C; G,3,E; H,3,F; I,4,G dan H; J,5,I. Proyek selesai ketika B dan J selesai. Asumsikan FS tanpa lag dan mulai pada waktu 0.",
+    "explanation": "Jaringan: Start → A → B → Finish; A → D → E → G → I → J → Finish; Start → C → F → H → I.\n\nForward pass: ES = MAX(EF predecessor), EF = ES + durasi. I menunggu G (EF 20) dan H (EF 8), sehingga ES I = 20, EF I = 24. J selesai pada waktu 29; B selesai pada waktu 10. Durasi proyek = MAX(29,10) = 29.\n\nBackward pass: LF = MIN(LS successor), LS = LF − durasi. B dan J punya LF = 29. A memiliki penerus B (LS 22) dan D (LS 3), sehingga LF A = 3, LS A = 0. TF = LS − ES = LF − EF.\n\nHasil (kode: ES, EF, LS, LF, TF):\nA: 0, 3, 0, 3, 0\nB: 3, 10, 22, 29, 19\nC: 0, 3, 12, 15, 12\nD: 3, 9, 3, 9, 0\nE: 9, 17, 9, 17, 0\nF: 3, 5, 15, 17, 12\nG: 17, 20, 17, 20, 0\nH: 5, 8, 17, 20, 12\nI: 20, 24, 20, 24, 0\nJ: 24, 29, 24, 29, 0\n\nJalur kritis A–D–E–G–I–J = 3+6+8+3+4+5 = 29 pekan. B memiliki float 19 pekan. Hafalan: maju MAX dan tambah; mundur MIN dan kurang.",
+    "source": "Data jaringan Tugas 2 yang telah dibahas dalam percakapan (Sesi 5). Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-013",
+    "type": "essay",
+    "topic": "Evaluasi PDM, PERT dan CPM",
+    "question": "Sebuah proyek POS memiliki ketergantungan kompleks dan durasi yang belum pasti. Bandingkan PDM dan PERT, lalu rekomendasikan pendekatan untuk mengidentifikasi jalur kritis dan mengelola waktu.",
+    "explanation": "PDM menyajikan hubungan antaraktivitas dengan FS, SS, FF, SF serta lead/lag. Kelebihannya fleksibel memodelkan ketergantungan; kekurangannya tidak otomatis memodelkan ketidakpastian durasi. PERT memakai tiga estimasi untuk menghasilkan expected time; kelebihannya mempertimbangkan ketidakpastian, kekurangannya bergantung pada kualitas estimasi.\n\nRekomendasi: untuk POS dengan ketidakpastian durasi, gunakan PERT untuk estimasi waktu, PDM untuk jaringan, dan analisis CPM untuk jalur kritis serta float berdasarkan durasi estimasi. PERT dan PDM bukan pilihan yang saling meniadakan. Jika diminta memilih salah satu untuk estimasi waktu yang tidak pasti, pilih PERT dengan alasan tersebut.",
+    "source": "Adaptasi soal evaluasi pada screenshot STSI4406. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-014",
+    "type": "essay",
+    "topic": "Estimasi dan penganggaran biaya",
+    "question": "Susun estimasi bottom-up dengan rincian (jumlah, gaji juta/bulan, bulan): PM (1,15,6), BA (1,12,2), SA (1,12,2), UI/UX (1,7,2), backend (2; 9,5; 4), frontend (2; 9,5; 4), QA (1,7,3), DevOps (1,10,3). Tambahkan infrastruktur Rp20 juta, overhead Rp10 juta dan cadangan risiko Rp15 juta. Bandingkan bottom-up dan top-down.",
+    "explanation": "Biaya tenaga kerja dalam juta rupiah: PM 90; BA 24; SA 24; UI/UX 14; backend 76 (2 × 9,5 × 4); frontend 76; QA 21; DevOps 30. Jumlah = 355 juta untuk 10 personel.\n\nTotal anggaran = 355 + 20 + 10 + 15 = Rp400 juta. Pajak dan margin vendor belum termasuk.\n\nBottom-up menjumlahkan estimasi setiap komponen; top-down mengalokasikan estimasi total ke bagian pekerjaan. Harga unit berdasarkan tarif per unit; cost-modelling menggunakan model parameter; survei kuantitas menghitung kuantitas kebutuhan. Cadangan risiko mengantisipasi ketidakpastian yang teridentifikasi.",
+    "source": "Adaptasi Tugas 3 / Sesi 7 dan finalisasi bank soal sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-015",
+    "type": "essay",
+    "topic": "Pengertian manajemen proyek",
+    "question": "Jelaskan pengertian proyek dan manajemen proyek sistem informasi, beserta karakteristik proyek serta perbedaannya dengan pekerjaan operasional.",
+    "explanation": "Proyek merupakan usaha sementara untuk menghasilkan produk, layanan atau hasil yang unik. Proyek memiliki tujuan, batas waktu, ruang lingkup, sumber daya, risiko dan hasil tertentu. Operasi rutin bersifat berulang dan berkelanjutan.\n\nManajemen proyek sistem informasi menerapkan pengetahuan, keterampilan, metode dan sumber daya untuk merencanakan, melaksanakan, mengendalikan serta menyelesaikan pengembangan sistem sesuai tujuan, ruang lingkup, jadwal, anggaran dan kualitas. Contoh proyek: pembangunan POS baru. Contoh operasi: pemrosesan transaksi harian setelah POS beroperasi.",
+    "source": "Pengayaan dari pembahasan Tugas 1 dan pola TMK 2025.1 sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-016",
+    "type": "essay",
+    "topic": "Triple Constraint",
+    "question": "Jelaskan Triple Constraint. Jika universitas meminta tambahan modul ketika waktu dan biaya tidak boleh berubah, apa yang harus dilakukan PM?",
+    "explanation": "Triple Constraint terdiri dari scope (cakupan pekerjaan), time (jadwal), dan cost (anggaran). Ketiganya saling berkaitan dan dapat memengaruhi kualitas.\n\nTambahan modul meningkatkan scope; bila waktu dan biaya tetap, PM harus menganalisis kapasitas, dampak teknis dan risiko, lalu mengusulkan pengurangan atau penundaan fitur lain, perubahan jadwal/anggaran, atau penolakan perubahan jika tidak layak. Keputusan perlu disetujui stakeholder dan baseline diperbarui bila perlu. Jangan mengorbankan kualitas atau keamanan tanpa evaluasi.",
+    "source": "Pembahasan Tugas 1 / Sesi 3. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-017",
+    "type": "essay",
+    "topic": "Siklus manajemen proyek dan SDLC",
+    "question": "Jelaskan lima kelompok proses manajemen proyek dan bedakan dengan SDLC.",
+    "explanation": "Initiation: menentukan tujuan dan kelayakan awal. Planning: merencanakan scope, jadwal, biaya, sumber daya dan risiko. Execution: melaksanakan pekerjaan. Monitoring & Controlling: mengukur realisasi dan mengendalikan penyimpangan sepanjang proyek. Closing: penerimaan formal, serah terima dan penutupan.\n\nSDLC berfokus pada proses pengembangan sistem (misalnya analisis, desain, coding, testing, penerapan dan pemeliharaan). Manajemen proyek mengelola seluruh pekerjaan, termasuk koordinasi, kontrak, biaya dan risiko. Kelompok proses tidak harus menjadi lima fase linier.",
+    "source": "Pembahasan Tugas 1 dan pengayaan pola TMK 2025.1. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-018",
+    "type": "essay",
+    "topic": "Extreme Project Management",
+    "question": "Bagaimana Extreme Project Management diterapkan pada proyek inovatif yang kebutuhan dan solusinya belum stabil?",
+    "explanation": "Extreme Project Management menekankan fleksibilitas dalam kondisi ketidakpastian dan perubahan tinggi. Penerapannya melalui tujuan yang dipahami bersama, perencanaan jangka pendek, iterasi, komunikasi intensif dengan stakeholder, evaluasi hasil, serta penyesuaian prioritas dan solusi.\n\nBerbeda dari pendekatan prediktif yang mengandalkan baseline rinci sejak awal, pendekatan ekstrem menerima bahwa kebutuhan dan solusi dapat berkembang. Namun batas biaya, risiko dan tata kelola tetap harus ditetapkan.",
+    "source": "Pengayaan berdasarkan pola TMK MSIM4406 2025.1 yang dibahas sebelumnya. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-019",
+    "type": "essay",
+    "topic": "Pengendalian biaya dan EVM",
+    "question": "Pada akhir bulan ketiga proyek memiliki PV Rp100 juta, EV Rp80 juta dan AC Rp90 juta. Hitung CPI, SPI, CV dan SV; jelaskan tindakan korektif.",
+    "explanation": "PV = nilai pekerjaan yang direncanakan, EV = nilai anggaran pekerjaan yang selesai, AC = biaya aktual.\n\nCPI = EV/AC = 80/90 ≈ 0,89; SPI = EV/PV = 80/100 = 0,8. CV = EV−AC = −Rp10 juta; SV = EV−PV = −Rp20 juta dalam satuan nilai anggaran (bukan hari).\n\nCPI di bawah 1 berarti biaya tidak efisien; SPI di bawah 1 berarti pekerjaan tertinggal dari rencana. PM perlu menganalisis penyebab, meninjau jalur kritis, produktivitas, perubahan scope dan biaya, serta menyusun tindakan korektif dan memonitor hasilnya.",
+    "source": "Pengayaan dari pembahasan pengendalian biaya Tugas 3. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-020",
+    "type": "essay",
+    "topic": "Kurva S",
+    "question": "Pada bulan keempat progress kumulatif rencana 75% dan aktual 65%. Jelaskan fungsi Kurva S, selisih progress, dan apakah data tersebut membuktikan pembengkakan biaya.",
+    "explanation": "Kurva S menggambarkan perkembangan kumulatif bobot pekerjaan atau biaya terhadap waktu. Selisih aktual terhadap rencana = 65%−75% = −10 poin persentase, sehingga progress tertinggal bila keduanya mengukur bobot yang sama.\n\nHal ini tidak otomatis membuktikan pembengkakan biaya; perlu data AC dan nilai pekerjaan (EV). PM mengevaluasi penyebab ketertinggalan, prioritas jalur kritis, kapasitas tim, serta penyesuaian yang diperlukan.",
+    "source": "Pembahasan Sesi 8 dan pengendalian biaya Tugas 3. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  },
+  {
+    "id": "stsi4406-essay-021",
+    "type": "essay",
+    "topic": "Kelayakan finansial",
+    "question": "Jelaskan PP, ROI, NPV, IRR dan BEP. Investasi awal Rp400 juta menghasilkan arus kas bersih Rp100 juta per tahun selama lima tahun. Hitung PP, ROI sederhana dan NPV pada diskonto 10%, serta interpretasikan.",
+    "explanation": "PP = investasi awal/arus kas bersih tahunan = 400/100 = 4 tahun (arus kas seragam).\n\nROI sederhana selama lima tahun = (500−400)/400 × 100% = 25%, tanpa diskonto.\n\nNPV = jumlah CFt/(1+r)^t − investasi awal. NPV = 100 × [1−(1,1)^−5]/0,1 − 400 ≈ 379,08−400 = −Rp20,92 juta. Pada diskonto 10%, proyek belum memenuhi tingkat pengembalian tersebut meskipun ROI sederhana positif. IRR adalah tingkat diskonto yang membuat NPV = 0. BEP adalah titik pendapatan total sama dengan biaya total (untuk BEP unit sederhana: biaya tetap/(harga per unit−biaya variabel per unit)).\n\nAsumsi arus kas akhir tahun, tanpa nilai sisa. Ini latihan akademik, bukan rekomendasi investasi.",
+    "source": "Pengayaan pembahasan Sesi 6. Latihan adaptasi dari pembahasan STSI4406 dalam percakapan; bukan naskah atau kunci resmi UT."
+  }
+]
